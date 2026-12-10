@@ -1,5 +1,7 @@
 # Brouillon du jeu de test (40 cas)
 
+**Figé le 10/12/2026.** Version de référence : tests/cas.jsonl. Toute modification ultérieure est datée et justifiée ici.
+
 Rédigé par Maureen à partir du SRD 5.1 (PDF officiel CC). Sources notées avec scripts/trouver.py, sans passer par la recherche du niveau 1.
 
 ## Cas « document » (20)
