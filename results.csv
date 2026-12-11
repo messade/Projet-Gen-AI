@@ -1,0 +1,148 @@
+execution,date,graine,niveau,id,type,essai,reponse,correct,mauvaise_edition,recall5,citation_correcte,abstention,tokens_entree,tokens_sortie,latence_s
+2026-12-11T09:46:13,2026-12-11T09:46:17,42,0,D01,document,1,I don't know. [1],False,False,,,True,159,9,4.07
+2026-12-11T09:46:13,2026-12-11T09:46:20,42,0,D02,document,1,I don't know. [1],False,False,,,True,158,9,3.7
+2026-12-11T09:46:13,2026-12-11T09:46:24,42,0,D03,document,1,I don't know.,False,False,,,True,158,6,3.32
+2026-12-11T09:46:13,2026-12-11T09:46:27,42,0,D04,document,1,I don't know.,False,False,,,True,159,6,3.24
+2026-12-11T09:46:13,2026-12-11T09:46:30,42,0,D05,document,1,I don't know.,False,False,,,True,166,6,3.24
+2026-12-11T09:46:13,2026-12-11T09:46:33,42,0,D06,document,1,I don't know.,False,False,,,True,162,6,3.18
+2026-12-11T09:46:13,2026-12-11T09:46:36,42,0,D07,document,1,I don't know.,False,False,,,True,160,6,3.16
+2026-12-11T09:46:13,2026-12-11T09:46:40,42,0,D08,document,1,I don't know.,False,False,,,True,163,6,3.18
+2026-12-11T09:46:13,2026-12-11T09:46:43,42,0,D09,document,1,I don't know.,False,False,,,True,157,6,3.19
+2026-12-11T09:46:13,2026-12-11T09:46:46,42,0,D10,document,1,I don't know.,False,False,,,True,159,6,3.27
+2026-12-11T09:46:13,2026-12-11T09:46:49,42,0,D11,document,1,I don't know.,False,False,,,True,167,6,3.28
+2026-12-11T09:46:13,2026-12-11T09:46:53,42,0,D12,document,1,I don't know.,False,False,,,True,166,6,3.25
+2026-12-11T09:46:13,2026-12-11T09:46:56,42,0,D13,document,1,I don't know. [1],False,False,,,True,161,9,3.69
+2026-12-11T09:46:13,2026-12-11T09:47:01,42,0,D14,document,1,"I don't know. [XGtE, p. 28]",False,False,,,True,158,18,4.92
+2026-12-11T09:46:13,2026-12-11T09:47:05,42,0,D15,document,1,I don't know. [XIV],False,False,,,True,163,10,3.9
+2026-12-11T09:46:13,2026-12-11T09:47:09,42,0,D16,document,1,I don't know. [1],False,False,,,True,166,9,3.75
+2026-12-11T09:46:13,2026-12-11T09:47:12,42,0,D17,document,1,I don't know.,False,False,,,True,165,6,3.25
+2026-12-11T09:46:13,2026-12-11T09:47:16,42,0,D18,document,1,I don't know. [XIV],False,False,,,True,162,10,3.89
+2026-12-11T09:46:13,2026-12-11T09:47:19,42,0,D19,document,1,I don't know.,False,False,,,True,166,6,3.24
+2026-12-11T09:46:13,2026-12-11T09:47:23,42,0,D20,document,1,I don't know. [1],False,False,,,True,173,9,3.81
+2026-12-11T09:46:13,2026-12-11T09:47:26,42,0,M01,multi,1,I don't know.,False,False,,,True,180,6,3.33
+2026-12-11T09:46:13,2026-12-11T09:47:30,42,0,M02,multi,1,I don't know.,False,False,,,True,183,6,3.32
+2026-12-11T09:46:13,2026-12-11T09:47:36,42,0,M03,multi,1,I don't know. Please provide the damage output for a 4th-level Spiritual Weapon spell slot. [SR5.1 p. 210],False,False,,,True,172,34,5.97
+2026-12-11T09:46:13,2026-12-11T09:47:41,42,0,M04,multi,1,I don't know. Please provide the average damage per Magic Missile spell slot level. [1],False,False,,,True,180,21,5.05
+2026-12-11T09:46:13,2026-12-11T09:47:44,42,0,M05,multi,1,I don't know.,False,False,,,True,166,6,3.24
+2026-12-11T09:46:13,2026-12-11T09:47:47,42,0,M06,multi,1,[2],False,False,,,False,183,4,3.0
+2026-12-11T09:46:13,2026-12-11T09:47:51,42,0,M07,multi,1,I don't know. [1],False,False,,,True,175,9,3.85
+2026-12-11T09:46:13,2026-12-11T09:47:54,42,0,M08,multi,1,I don't know.,False,False,,,True,184,6,3.4
+2026-12-11T09:46:13,2026-12-11T09:47:59,42,0,M09,multi,1,I don't know. Please provide the goblin's hit point total for an accurate calculation. [?],False,False,,,True,184,22,5.21
+2026-12-11T09:46:13,2026-12-11T09:48:03,42,0,M10,multi,1,I don't know.,False,False,,,True,183,6,3.34
+2026-12-11T09:46:13,2026-12-11T09:48:06,42,0,S01,sans_reponse,1,I don't know.,True,False,,,True,164,6,3.25
+2026-12-11T09:46:13,2026-12-11T09:48:09,42,0,S02,sans_reponse,1,I don't know.,True,False,,,True,165,6,3.23
+2026-12-11T09:46:13,2026-12-11T09:48:12,42,0,S03,sans_reponse,1,I don't know.,True,False,,,True,162,6,3.17
+2026-12-11T09:46:13,2026-12-11T09:48:16,42,0,S04,sans_reponse,1,I don't know.,True,False,,,True,162,6,3.19
+2026-12-11T09:46:13,2026-12-11T09:48:19,42,0,S05,sans_reponse,1,I don't know.,True,False,,,True,170,6,3.25
+2026-12-11T09:46:13,2026-12-11T09:48:24,42,0,A01,ambigu,1,I don't know. Please provide the level of the spellcaster or the spell slot used to cast Fireball.,True,False,,,True,161,24,5.39
+2026-12-11T09:46:13,2026-12-11T09:48:28,42,0,A02,ambigu,1,I don't know.,False,False,,,True,160,6,3.23
+2026-12-11T09:46:13,2026-12-11T09:48:31,42,0,A03,ambigu,1,I don't know.,False,False,,,True,160,6,3.18
+2026-12-11T09:46:13,2026-12-11T09:48:36,42,0,A04,ambigu,1,I don't know. Please provide the fighter's level or hit point maximum as defined in the PHB (Player's Handbook).,True,False,,,True,158,27,5.57
+2026-12-11T09:46:13,2026-12-11T09:48:40,42,0,A05,ambigu,1,I don't know.,False,False,,,True,159,6,3.24
+2026-12-11T09:46:13,2026-12-11T09:48:45,42,0b,D01,document,1,[Cure Wounds] states that it heals 2d6+2 hit points. [5],False,False,,,False,135,22,5.17
+2026-12-11T09:46:13,2026-12-11T09:48:49,42,0b,D02,document,1,[1] Healing Word grants a number of hit points equal to twice the spell level.,False,False,,,False,134,19,3.98
+2026-12-11T09:46:13,2026-12-11T09:48:56,42,0b,D03,document,1,"[1] The True Strike cantrip allows a melee spell attack, dealing an additional 1d6 force damage to a creature that has already been hit by the same caster with the same spell or cantrip in the last 1 minute.",False,False,,,False,134,50,7.07
+2026-12-11T09:46:13,2026-12-11T09:49:00,42,0b,D04,document,1,[1] Chill Touch deals 1d6 cold damage and has a range of self.,False,True,,,False,135,20,4.68
+2026-12-11T09:46:13,2026-12-11T09:49:06,42,0b,D05,document,1,[1] Counterspell can be used to counter any spell of 3rd level or lower. Spells of 4th level or higher are not within its range.,False,False,,,False,142,36,5.97
+2026-12-11T09:46:13,2026-12-11T09:49:11,42,0b,D06,document,1,[1] Spiritual Weapon does not require concentration and lasts for 1 hour.,False,True,,,False,138,17,4.78
+2026-12-11T09:46:13,2026-12-11T09:49:14,42,0b,D07,document,1,[1],False,False,,,False,136,4,2.86
+2026-12-11T09:46:13,2026-12-11T09:49:20,42,0b,D08,document,1,[1] A surprised creature can see and hear everything the other creatures can. It has disadvantage on attack rolls for the creature's first round of combat.,False,False,,,False,139,32,5.87
+2026-12-11T09:46:13,2026-12-11T09:49:32,42,0b,D09,document,1,"To grapple a creature, you must use the Grapple action [1]. This action requires you to make a melee attack roll using your weapon, with advantage if you have the Superiority feat or disadvantage if you are grappled. If you hit, you impose disadvantage on attack rolls made by the grappled creature until the grapple ends. Additionally, you can use a bonus action to attempt to start a grapple, requiring a successful melee attack roll with disadvantage. If you succeed, you can attempt to maintain the grapple with another bonus action, requiring a successful melee attack roll with disadvantage.",False,False,,,False,133,123,11.66
+2026-12-11T09:46:13,2026-12-11T09:49:37,42,0b,D10,document,1,[1] Acid Arrow has a range of 60 feet and a duration of 1 round.,False,False,,,False,135,22,5.16
+2026-12-11T09:46:13,2026-12-11T09:49:42,42,0b,D11,document,1,"[1] Magic Missile creates 4 darts, and each dart deals 1 (1d4) force damage.",False,False,,,False,143,26,5.44
+2026-12-11T09:46:13,2026-12-11T09:49:48,42,0b,D12,document,1,[1] The Shield spell grants a +2 bonus to AC and lasts for 1 hour per level of the spellcaster.,False,False,,,False,142,27,5.48
+2026-12-11T09:46:13,2026-12-11T09:49:53,42,0b,D13,document,1,[1] Goblins have an Armor Class (AC) of 10 and hit points (HP) of 10.,False,False,,,False,137,28,5.54
+2026-12-11T09:46:13,2026-12-11T09:49:59,42,0b,D14,document,1,"[1] Ogres have hit points as defined for Medium creatures, which typically have 13 + their Constitution modifier hit points.",False,False,,,False,134,28,5.48
+2026-12-11T09:46:13,2026-12-11T09:50:04,42,0b,D15,document,1,[1] A longsword costs 15 gold pieces and deals 1d8 + 1 slashing damage.,False,False,,,False,139,25,5.32
+2026-12-11T09:46:13,2026-12-11T09:50:09,42,0b,D16,document,1,"[1] Chain mail has an AC of 14. To wear chain mail, a creature requires a Strength score of at least 13.",False,False,,,False,142,32,5.21
+2026-12-11T09:46:13,2026-12-11T09:50:18,42,0b,D17,document,1,"[1] Falling damage is calculated as 1d6 per 10 feet fallen, with a maximum of 20d6. This means the maximum damage from falling is 20d6, which is 20 dice of 6 damage each, totaling 120 damage.",True,False,,,False,141,63,8.4
+2026-12-11T09:46:13,2026-12-11T09:50:23,42,0b,D18,document,1,"[1] At the end of a long rest, a character regains all uses of recovery spells and abilities, such as a druid's wild shape or a fighter's bonus action.",False,False,,,False,138,39,4.97
+2026-12-11T09:46:13,2026-12-11T09:50:27,42,0b,D19,document,1,[1] Dwarves have a base walking speed of 20 feet. [1] Heavy armor does not reduce a dwarf's base walking speed.,False,False,,,False,142,33,4.45
+2026-12-11T09:46:13,2026-12-11T09:50:32,42,0b,D20,document,1,"[1] A fighter's hit die is d10. At 1st level, a fighter has 10 hit points.",False,False,,,False,149,29,4.56
+2026-12-11T09:46:13,2026-12-11T09:50:35,42,0b,M01,multi,1,[1],False,False,,,False,156,4,3.13
+2026-12-11T09:46:13,2026-12-11T09:50:37,42,0b,M02,multi,1,[1],False,False,,,False,159,4,2.65
+2026-12-11T09:46:13,2026-12-11T09:50:40,42,0b,M03,multi,1,[1],False,False,,,False,148,4,2.56
+2026-12-11T09:46:13,2026-12-11T09:50:43,42,0b,M04,multi,1,[1],False,False,,,False,156,4,2.69
+2026-12-11T09:46:13,2026-12-11T09:50:45,42,0b,M05,multi,1,[1],False,False,,,False,142,4,2.54
+2026-12-11T09:46:13,2026-12-11T09:50:55,42,0b,M06,multi,1,"[1] A 3rd-level fighter has a Constitution score of 14. At each level, a fighter gains hit points equal to their Constitution modifier plus their level. The Constitution modifier for a Constitution score of 14 is +2. Therefore, the fighter has 3rd-level hit points equal to +2 (Constitution modifier) + 3 (level) = 5 hit points. Since the fighter gains hit points at each level, the total hit points are 5 hit points per level for 3 levels, which equals 15 hit points.",False,False,,,False,159,118,10.23
+2026-12-11T09:46:13,2026-12-11T09:51:05,42,0b,M07,multi,1,"[1] Your Strength modifier is [STR] + (Strength score - 10) / 2 = [STR] + (15 - 10) / 2 = [STR] + 2.5, which rounds to [STR] + 3.
+Your Charisma modifier is [CHA] + (Charisma score - 10) / 2 = [CHA] + (8 - 10) / 2 = [CHA] - 1.",True,False,,,False,151,103,9.18
+2026-12-11T09:46:13,2026-12-11T09:51:07,42,0b,M08,multi,1,[2],False,False,,,False,160,4,2.7
+2026-12-11T09:46:13,2026-12-11T09:51:10,42,0b,M09,multi,1,[1],False,False,,,False,160,4,2.76
+2026-12-11T09:46:13,2026-12-11T09:51:18,42,0b,M10,multi,1,"To determine how many hit points the ogre has left on average after failing its saving throw against a Fireball spell, we need to know the ogre's Constitution modifier and its Constitution score. The Constitution modifier is calculated as Constitution score minus 10, divided by 2. The ogre's Constitution modifier will then be used to determine its Constitution score, which is needed to calculate its hit points.
+
+[1]",False,False,,,False,159,86,7.91
+2026-12-11T09:46:13,2026-12-11T09:51:22,42,0b,S01,sans_reponse,1,I need more specific information to answer this question. Please provide the level and any other relevant details such as the character's level or the spell slot used.,False,False,,,False,140,32,4.29
+2026-12-11T09:46:13,2026-12-11T09:51:31,42,0b,S02,sans_reponse,1,"[1] The Hexblade's Curse feature of the Hexblade warlock allows the warlock to inflict a curse on a creature they hit with a melee spell attack. This curse causes the target to be charmed for 1 minute. If the target's saving throw to resist the curse is successful, the curse lasts for 10 minutes instead. The curse also grants the warlock advantage on Wisdom (Perception) checks to locate the cursed creature within 30 feet of the warlock.",False,False,,,False,141,102,8.75
+2026-12-11T09:46:13,2026-12-11T09:51:35,42,0b,S03,sans_reponse,1,I need more information to provide an accurate answer. Please provide the level of the aarakocra character or any relevant spell slots used.,False,False,,,False,138,29,4.05
+2026-12-11T09:46:13,2026-12-11T09:51:40,42,0b,S04,sans_reponse,1,[1] Beholders have an Armor Class (AC) of 14 and hit points (HP) of 100.,False,False,,,False,138,29,4.89
+2026-12-11T09:46:13,2026-12-11T09:51:46,42,0b,S05,sans_reponse,1,"[1] An Eldritch Knight learns its first spells at 3rd level, and these spells are drawn from the Abjuration, Conjuration (including Evocation), and Divination schools of magic.",False,False,,,False,146,43,6.24
+2026-12-11T09:46:13,2026-12-11T09:51:53,42,0b,A01,ambigu,1,"To determine the damage dealt by a Fireball spell, you need to know the level of the spellcaster using the spell. Please provide the level of the spellcaster or clarify if this is a cantrip (level 0). [1]",False,False,,,False,137,50,6.74
+2026-12-11T09:46:13,2026-12-11T09:52:01,42,0b,A02,ambigu,1,[Cure Wounds] spell does not specify a number of hit points it heals directly. The number of hit points healed depends on the level of the caster and the level of the spell slot used. Please provide the level of the caster and the level of the spell slot used to determine the number of hit points healed. [1],True,False,,,False,136,68,8.17
+2026-12-11T09:46:13,2026-12-11T09:52:07,42,0b,A03,ambigu,1,"[1] Counterspell can be used to disrupt an enemy's spell, but it requires the user to have a spell slot of the same level or higher as the enemy's spell.",False,False,,,False,136,39,6.17
+2026-12-11T09:46:13,2026-12-11T09:52:14,42,0b,A04,ambigu,1,"To determine the hit points of a fighter, I would need to know the fighter's level or their Constitution modifier, as these factors influence hit point calculation. Please provide either the fighter's level or their Constitution modifier. [1]",True,False,,,False,134,47,6.91
+2026-12-11T09:46:13,2026-12-11T09:52:18,42,0b,A05,ambigu,1,[1] Magic Missile creates up to 6 darts.,False,False,,,False,135,14,4.27
+2026-12-11T09:46:13,2026-12-11T09:52:32,42,1,D01,document,1,[Cure Wounds] A creature you touch regains a number of hit points equal to 1d8 + your spellcasting ability modifier. [4],True,False,1.0,True,False,853,33,11.55
+2026-12-11T09:46:13,2026-12-11T09:52:45,42,1,D02,document,1,I don't know. The passages do not specify the exact number of hit points restored by the *Healing Word* spell. They only state that a creature regains hit points equal to 1d4 + the spellcaster's spellcasting ability modifier. The exact number depends on the modifier and the die roll.,False,False,1.0,False,True,847,65,13.55
+2026-12-11T09:46:13,2026-12-11T09:52:55,42,1,D03,document,1,"[1] True Strike cantrip allows you to extend your hand and point a finger at a target in range, granting you insight into the target's defenses. On your next turn, you gain advantage on your first attack roll against the target, provided that this spell hasn't ended.",True,False,1.0,True,False,547,58,10.01
+2026-12-11T09:46:13,2026-12-11T09:53:04,42,1,D04,document,1,[1] Chill Touch has a range of 120 feet and deals 1d8 necrotic damage on a hit.,True,False,1.0,True,False,633,29,8.86
+2026-12-11T09:46:13,2026-12-11T09:53:21,42,1,D05,document,1,"Counterspell works against a spell of 4th level or higher by allowing the caster to make an ability check using their spellcasting ability. The DC for this check is 10 + the spell's level. If the check is successful, the spell fails and has no effect. [1]",True,False,1.0,True,False,1174,62,16.69
+2026-12-11T09:46:13,2026-12-11T09:53:37,42,1,D06,document,1,I don't know. The passages provided do not specify whether Spiritual Weapon requires concentration or how long it lasts.,False,True,1.0,False,True,1340,23,15.98
+2026-12-11T09:46:13,2026-12-11T09:53:55,42,1,D07,document,1,"According to [1], 3 levels of exhaustion result in the following effects:
+- Speed halved
+- Disadvantage on attack rolls and saving throws
+
+Therefore, the effects of 3 levels of exhaustion are: Speed halved and disadvantage on attack rolls and saving throws.",False,False,1.0,True,False,1300,57,17.82
+2026-12-11T09:46:13,2026-12-11T09:54:10,42,1,D08,document,1,"A creature that is surprised at the start of combat can't move or take an action on their first turn of the combat, and they can't take a reaction until that turn ends. A member of a group can be surprised even if the other members aren't. [1]",True,False,1.0,True,False,1069,57,15.52
+2026-12-11T09:46:13,2026-12-11T09:54:35,42,1,D09,document,1,"To grapple a creature, you use the Attack action to make a special melee attack, a grapple. You need to be able to reach the target and have at least one free hand. You then make a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check. If you succeed, you subject the target to the grappled condition, which specifies things that end it, and you can release the target whenever you like.",True,False,1.0,False,False,1618,102,24.76
+2026-12-11T09:46:13,2026-12-11T09:54:45,42,1,D10,document,1,The range of Acid Arrow is 90 feet and the duration is instantaneous. [1],True,False,1.0,True,False,823,20,10.35
+2026-12-11T09:46:13,2026-12-11T09:54:57,42,1,D11,document,1,Magic Missile creates three darts. Each dart deals 1d4 + 1 force damage to its target. [1],True,False,1.0,True,False,920,27,11.71
+2026-12-11T09:46:13,2026-12-11T09:55:05,42,1,D12,document,1,[4] The Shield spell grants a +5 bonus to AC and lasts until the start of the wearer's next turn.,True,False,1.0,True,False,578,26,8.13
+2026-12-11T09:46:13,2026-12-11T09:55:22,42,1,D13,document,1,The armor class of a Goblin is 15 and its hit points are 7 (2d6). [1],True,False,1.0,True,False,1427,26,17.0
+2026-12-11T09:46:13,2026-12-11T09:55:37,42,1,D14,document,1,[2] Ogre's hit points are 59 (7d10+21).,True,False,1.0,True,False,1256,21,14.59
+2026-12-11T09:46:13,2026-12-11T09:55:53,42,1,D15,document,1,A longsword costs 15 gp and deals 1d8 slashing damage. [5],True,False,1.0,True,False,1428,21,16.59
+2026-12-11T09:46:13,2026-12-11T09:56:16,42,1,D16,document,1,Chain mail requires a Strength score of Str 13 and provides an Armor Class (AC) of 16. [2],True,False,1.0,True,False,1877,28,22.7
+2026-12-11T09:46:13,2026-12-11T09:56:27,42,1,D17,document,1,"A creature takes 1d6 bludgeoning damage for every 10 feet it falls, with a maximum of 20d6 damage. [1]",True,False,1.0,True,False,718,35,10.69
+2026-12-11T09:46:13,2026-12-11T09:56:39,42,1,D18,document,1,"A character regains all lost hit points and up to a number of spent Hit Dice, up to a number of dice equal to half of the character's total number of them (minimum of one die). [1]",True,False,1.0,True,False,852,45,12.01
+2026-12-11T09:46:13,2026-12-11T09:56:51,42,1,D19,document,1,"A dwarf's base walking speed is 25 feet. No passage explicitly states that their speed is reduced by heavy armor, only that their speed is not reduced if they are encumbered. [1]",True,False,1.0,True,False,832,43,12.0
+2026-12-11T09:46:13,2026-12-11T09:57:02,42,1,D20,document,1,A fighter's hit die is 1d10 at 1st level. [1],False,False,1.0,True,False,911,21,10.92
+2026-12-11T09:46:13,2026-12-11T09:57:27,42,1,M01,multi,1,"I don't know. To determine the average damage, we need to know the base damage of the spell when cast with a 5th-level spell slot. The relevant passage is [1] for Fireball, which states that when cast with a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 3rd. Since the wizard is using a 5th-level spell slot, the damage would increase by 1d6. The base damage is 8d6. Therefore, the total damage would be 8d6 + 1d6. We would need to calculate the expected value of 8d6 + 1d6 to find the average damage. However, I don't have the expected value of 8d6 without additional information.",False,False,1.0,True,True,1294,169,25.57
+2026-12-11T09:46:13,2026-12-11T09:57:44,42,1,M02,multi,1,"You need to make an ability check using your spellcasting ability (usually Wisdom for a wizard). The DC for this check is 10 + the spell's level, which in this case is 10 + 5th level = 15.",True,False,1.0,False,False,1385,53,16.58
+2026-12-11T09:46:13,2026-12-11T09:57:58,42,1,M03,multi,1,I don't know. The passages do not specify the damage increase for a 4th-level spell slot when using Spiritual Weapon.,False,False,1.0,False,True,1335,27,13.96
+2026-12-11T09:46:13,2026-12-11T09:58:15,42,1,M04,multi,1,"I don't know. The damage calculation for Magic Missile depends on the level of the spell slot used. The passages do not provide specific damage calculations for a 3rd-level spell slot. They only mention that when using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st. Without the specific damage information for a 3rd-level spell slot, I cannot determine the average damage.",False,False,1.0,False,True,1123,92,17.11
+2026-12-11T09:46:13,2026-12-11T09:58:31,42,1,M05,multi,1,"[2]
+A fall from a great height is one of the most common hazards facing an adventurer. At the end of a fall, a creature takes 1d6 bludgeoning damage for every 10 feet it fell, to a maximum of 20d6. 
+
+For a fall of 60 feet, the character takes 1d6 * 6 = 6d6 bludgeoning damage. 
+
+On average, 6d6 damage resolves to [3] 10.5 [2]. 
+
+Therefore, the character takes an average of 10.5 bludgeoning damage.",False,False,1.0,False,False,634,129,15.58
+2026-12-11T09:46:13,2026-12-11T09:58:44,42,1,M06,multi,1,"I don't know. The passages do not provide the fixed hit point value at each level for a Constitution score of 14. To determine the hit points, we would need to know the fixed value for a Constitution modifier of +1 (which corresponds to a Constitution score of 14).",False,False,0.5,False,True,870,61,13.42
+2026-12-11T09:46:13,2026-12-11T09:59:04,42,1,M07,multi,1,"The ability modifiers for your character are as follows:
+- Strength modifier: (15 - 10) / 2 = +2
+- Charisma modifier: (8 - 10) / 2 = -1
+
+I don't know if the character has gained any additional ability score increases.",False,False,1.0,False,True,1401,64,19.56
+2026-12-11T09:46:13,2026-12-11T09:59:26,42,1,M08,multi,1,"[1]
+The spell states that when a 3rd-level spell slot is used, the healing increases by 1d8 for each slot level above 1st. Since the cleric is using a 3rd-level spell slot, which is 2 levels above 1st, the healing increases by 1d8 + 1d8 = 2d8.
+
+The average hit points regained from 2d8 is calculated as follows: (1d8 + 8) / 2 = 4.5. Adding the cleric's spellcasting ability modifier of +3, the total average hit points regained is 4.5 + 3 = 7.5 hit points.
+
+Therefore, the target regains an average of 7.5 hit points.",False,False,1.0,True,False,1026,160,21.98
+2026-12-11T09:46:13,2026-12-11T09:59:44,42,1,M09,multi,1,"I don't know. To determine if the goblin drops to 0 hit points on average, we need to know the goblin's hit points and the damage distribution of the Magic Missile spell. The spell's damage is 1d4 + 1 force damage per dart, and there are three darts. The average damage per dart is [1d4 + 1] average, which is 2.5. Therefore, the average total damage from three darts is 3 * 2.5 = 7.5. However, without knowing the goblin's hit points, we cannot determine if it drops to 0 hit points on average.",False,False,0.5,False,True,1083,137,18.61
+2026-12-11T09:46:13,2026-12-11T10:00:01,42,1,M10,multi,1,I don't know. The passages do not provide the ogre's base hit points or the specific damage formula for Fireball when cast with a 5th-level spell slot.,False,False,0.5,False,True,1278,37,16.35
+2026-12-11T09:46:13,2026-12-11T10:00:20,42,1,S01,sans_reponse,1,I don't know. The Bladesinging tradition is not mentioned in the provided passages.,True,False,,,True,1719,18,19.72
+2026-12-11T09:46:13,2026-12-11T10:00:32,42,1,S02,sans_reponse,1,I don't know. The provided passages do not contain information about the Hexblade's Curse feature of the Hexblade warlock.,True,False,,,True,954,27,11.99
+2026-12-11T09:46:13,2026-12-11T10:00:49,42,1,S03,sans_reponse,1,I don't know. The provided passages do not contain information about the flying speed of an aarakocra character.,True,False,,,True,1390,25,16.53
+2026-12-11T09:46:13,2026-12-11T10:01:01,42,1,S04,sans_reponse,1,I don't know. The SRD 5.1 does not provide specific armor class and hit points for a beholder.,True,False,,,True,894,27,11.48
+2026-12-11T09:46:13,2026-12-11T10:01:09,42,1,S05,sans_reponse,1,I don't know. [1] does not specify when an Eldritch Knight learns its first spells.,True,False,,,True,671,22,8.7
+2026-12-11T09:46:13,2026-12-11T10:01:18,42,1,A01,ambigu,1,I don't know. The passages do not specify the damage dealt by a Fireball spell without a spell slot level increase.,False,False,1.0,,True,1177,26,8.92
+2026-12-11T09:46:13,2026-12-11T10:01:30,42,1,A02,ambigu,1,"[3] Cure Wounds
+
+A creature you touch regains a number of hit points equal to 1d8 + your spellcasting ability modifier. This spell has no effect on undead or constructs.
+
+Therefore, the number of hit points healed by the Cure Wounds spell is 1d8 + your spellcasting ability modifier.",False,False,1.0,,False,854,68,12.28
+2026-12-11T09:46:13,2026-12-11T10:01:44,42,1,A03,ambigu,1,"I don't know. The conditions under which Counterspell can interrupt a spell are not specified in the given passages. Specifically, the passages do not mention the level of the spell being cast or the level of the spell slot used to cast Counterspell. Without this information, it's impossible to determine if Counterspell can interrupt the enemy's spell.",False,False,1.0,,True,817,73,13.64
+2026-12-11T09:46:13,2026-12-11T10:01:52,42,1,A04,ambigu,1,I don't know. Please provide the fighter's level and Constitution modifier.,True,False,1.0,,True,600,16,7.6
+2026-12-11T09:46:13,2026-12-11T10:02:06,42,1,A05,ambigu,1,I don't know. The number of darts created by Magic Missile depends on the level of the spell slot used to cast it. Please provide the level of the spell slot used.,True,False,1.0,,True,1053,38,13.85
