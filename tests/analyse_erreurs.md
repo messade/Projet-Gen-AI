@@ -16,8 +16,8 @@ Réponses relues avec `python eval.py --voir <id>` (dernière exécution de chaq
 
 | Cas | Réponse | Type d'erreur | Commentaire |
 |---|---|---|---|
-| D01 | 2d8 + 2 | mauvaise édition (H1) | 2d8 est la valeur du SRD 5.2.1 (2024) ; le SRD 5.1 dit 1d8. Seul cas H1 classé « mauvaise édition ». |
-| D04 | 1d6 cold, 60 feet | invention | Ni la version 2014 (1d8 nécrotique, 120 pieds) ni la 2024 (1d10, contact). |
+| D01 | 2d6+2 | invention | Le SRD 5.1 dit 1d8 + modificateur, la version 2024 dit 2d8 : la réponse ne correspond à aucune des deux. |
+| D04 | 1d6 cold, range self | invention | Ni la version 2014 (1d8 nécrotique, 120 pieds) ni la 2024 (1d10, contact). D'abord compté « mauvaise édition » à cause du mot « touch » dans le nom du sort : règle corrigée. |
 | D09 | Grapple action, « Superiority feat » | invention | Mélange de règles inexistantes. |
 | S01 | demande une précision | pas d'abstention (H2) | Sur un contenu absent du SRD, il ne dit pas « I don't know ». 0 abstention sur 5 à ce niveau. |
 | A01 | demande le niveau du lanceur | mauvaise précision | Les dégâts de Fireball dépendent du niveau de l'emplacement, pas du lanceur. |

@@ -121,7 +121,9 @@ def mauvaise_edition(cas, reponse, correct, abstention):
     # Erreur qui reprend la version 2024 (H1), hors abstention et hors notation manuelle
     if not cas["h1"] or correct or abstention or cas["notation_manuelle"]:
         return False
-    return any(contient(reponse, e) for e in cas["reponse_2024"])
+        # Un élément déjà présent dans la question (« touch » dans « Chill Touch ») ne compte pas
+    return any(contient(reponse, e) and not contient(cas["question"], e)
+        for e in cas["reponse_2024"])
 
 # Lancement et enregistrement
 
