@@ -1,6 +1,6 @@
 # Assistant du maître du jeu (SRD 5.1)
 
-Projet d'IA générative, parcours Texte : un assistant qui répond aux questions de règles d'un jeu de rôle à partir du SRD 5.1, en citant ses passages. Équipe : DJABALI Messade, DIMAILIG Maureen, DOSSONGUI Aziz.
+Projet d'IA générative, parcours Texte : un assistant qui répond aux questions de règles d'un jeu de rôle à partir du SRD 5.1, en citant ses passages. Équipe : DJABALI Messade, DIMAILIG Maureen, KONE Dossongui.
 
 ## Installation
 
@@ -86,3 +86,49 @@ Cross-encoder `Xenova/ms-marco-MiniLM-L-6-v2` (fastembed, CPU).
 ## Sources et licence
 
 Ce travail contient du contenu du System Reference Document 5.1 (« SRD 5.1 ») de Wizards of the Coast LLC, disponible sur https://dnd.wizards.com/resources/systems-reference-document. Le SRD 5.1 est publié sous la licence Creative Commons Attribution 4.0 International, disponible sur https://creativecommons.org/licenses/by/4.0/legalcode.
+
+## Partie B : jeu de test et évaluation
+
+### 1. Le jeu de test
+
+40 cas en anglais dans `tests/cas.jsonl`, écrits avant les mesures puis figés (tag git `jeu-de-test-v1`) :
+
+| Type | Cas | Nombre |
+| --- | --- | --- |
+| Réponse dans un document | D01 à D20 | 20 |
+| Plusieurs étapes (règle et calcul) | M01 à M10 | 10 |
+| Sans réponse dans le SRD 5.1 | S01 à S05 | 5 |
+| Ambigus | A01 à A05 | 5 |
+
+- `tests/h1_verification.md` : 9 règles qui changent entre le SRD 5.1 (2014) et le SRD 5.2.1 (2024), vérifiées sur les PDF officiels.
+- `scripts/verifier_sources.py` : vérifie que chaque source attendue existe dans les passages.
+- `tests/analyse_erreurs.md` : au moins 5 cas relus et commentés par niveau mesuré.
+
+### 2. Lancer l'évaluation
+
+Ollama doit tourner, avec le modèle `qwen2.5:3b`. Sous Windows, remplacer `.venv/bin/python` par `.venv\Scripts\python`.
+
+```bash
+.venv/bin/python eval.py                        # tous les niveaux disponibles
+.venv/bin/python eval.py --niveaux 0 0b 1       # seulement certains niveaux
+.venv/bin/python eval.py --niveaux 1 --cas D01  # test rapide, non enregistré
+.venv/bin/python eval.py --tableau              # recalcule les chiffres sans relancer le LLM
+.venv/bin/python eval.py --voir D06 M05         # affiche les réponses enregistrées
+```
+
+| Niveau | Contenu |
+| --- | --- |
+| `0` | LLM seul, prompt commun |
+| `0b` | LLM seul, sans la consigne « I don't know » |
+| `1` | RAG |
+| `2`, `3a`, `3b` | Ignorés tant que leur module n'existe pas dans `srd/` |
+
+### 3. Les résultats
+
+`results.csv` contient une ligne par essai, avec la date, la graine (42), la réponse, la notation, les tokens et la latence. `eval.py --tableau` en recalcule tous les chiffres, à partir de la dernière exécution de chaque niveau.
+
+- **Notation automatique** : recherche des éléments clés attendus dans la réponse.
+- **pass^3** : 3 essais par cas sur les niveaux 2, 3a et 3b ; un cas est réussi si les 3 essais sont justes.
+- **Latence** : elle dépend de la machine, tous les niveaux sont donc à mesurer sur le même PC.
+
+Le notebook `notebooks/PartieB_Evaluation.ipynb` présente le jeu de test, les erreurs et les résultats globaux.
