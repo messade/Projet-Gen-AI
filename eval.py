@@ -195,7 +195,7 @@ def charger_resultats(chemin=RESULTATS):
     for col in ("correct", "mauvaise_edition", "citation_correcte", "abstention"):
         df[col] = booleens(df[col])
     # Garde la dernière exécution de chaque niveau
-        df = df[df["execution"] == df.groupby("niveau")["execution"].transform("max")].copy()
+    df = df[df["execution"] == df.groupby("niveau")["execution"].transform("max")].copy()
     return renoter(df)
 
 
@@ -218,16 +218,17 @@ def tableau(df):
             "Exactitude multi-étapes (essai 1)": part(e1[e1["type"] == "multi"]["correct"]),
             "Recall@5 des passages": (round(e1["recall5"].dropna().mean(), 2)
                                       if e1["recall5"].notna().any() else "—"),
-                        "Citations correctes (réponses données)": part(e1["citation_correcte"]),
+            "Citations correctes (réponses données)": part(e1["citation_correcte"]),
             "Citations correctes (strict, abstentions comprises)": part(e1["citation_stricte"]),
             "Abstention correcte (5 cas)": part(e1[e1["type"] == "sans_reponse"]["correct"]),
             "Demande de précision (5 cas ambigus)": part(e1[e1["type"] == "ambigu"]["correct"]),
             "Réussite pass^3 (10 cas multi)": pass3,
             "Erreurs « mauvaise édition » (9 cas H1)": int(e1["mauvaise_edition"].sum()),
-            "Tokens moyens par demande": round((d["tokens_entree"] + d["tokens_sortie"]).mean()),
+            "Tokens moyens par demande": int(round((d["tokens_entree"] + d["tokens_sortie"]).mean())),
             "Latence moyenne (s)": round(d["latence_s"].mean(), 1),
         }
-    return pd.DataFrame(colonnes)
+    # Object : garde les entiers sans décimales
+    return pd.DataFrame({n: pd.Series(v, dtype=object) for n, v in colonnes.items()})
 
 
 def comparer(df, avant, apres):

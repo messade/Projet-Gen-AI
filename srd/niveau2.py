@@ -76,6 +76,9 @@ def _action(texte):
     return action if isinstance(action, dict) else {}
 
 
+FORMULE_SEULE = re.compile(r"^\s*(roll|calculate|compute|what is)?\s*[\d\sdD+\-*/().]+\??\s*$", re.I)
+
+
 def agent(question, *, recherche=None, verifier_precision=None):
     bilan = dict(tokens_entree=0, tokens_sortie=0, latence_s=0.0)
     passages = []
@@ -102,6 +105,9 @@ def agent(question, *, recherche=None, verifier_precision=None):
                 "Request: " + question)
     action = _action(appeler(contexte))
     outil = action.get("tool")
+    # Calcul direct seulement pour une formule seule, sinon la règle doit être lue
+    if outil in ("calc", "roll") and not FORMULE_SEULE.match(question):
+        outil = "search"
     observations = []
     rng = random.Random(SEED)
     if outil not in ("calc", "roll", "sheet"):

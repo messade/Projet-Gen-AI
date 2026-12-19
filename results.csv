@@ -146,3 +146,93 @@ Therefore, the number of hit points healed by the Cure Wounds spell is 1d8 + you
 2026-12-11T09:46:13,2026-12-11T10:01:44,42,1,A03,ambigu,1,"I don't know. The conditions under which Counterspell can interrupt a spell are not specified in the given passages. Specifically, the passages do not mention the level of the spell being cast or the level of the spell slot used to cast Counterspell. Without this information, it's impossible to determine if Counterspell can interrupt the enemy's spell.",False,False,1.0,,True,817,73,13.64
 2026-12-11T09:46:13,2026-12-11T10:01:52,42,1,A04,ambigu,1,I don't know. Please provide the fighter's level and Constitution modifier.,True,False,1.0,,True,600,16,7.6
 2026-12-11T09:46:13,2026-12-11T10:02:06,42,1,A05,ambigu,1,I don't know. The number of darts created by Magic Missile depends on the level of the spell slot used to cast it. Please provide the level of the spell slot used.,True,False,1.0,,True,1053,38,13.85
+2026-12-19T23:47:35,2026-12-19T23:48:04,42,2,D01,document,1,"According to [4], the spell *Cure Wounds* regenerates a number of hit points equal to 1d8 + your spellcasting ability modifier. Therefore, the number of hit points restored by *Cure Wounds* can vary, but it is at least 1d8 (which is 1 to 8 hit points) and at most 1d8 + your modifier.",True,False,1.0,True,False,2102,114,27.6
+2026-12-19T23:47:35,2026-12-19T23:48:26,42,2,D02,document,1,I don't know. The passages provided do not specify the number of hit points restored by the *Healing Word* spell. They only mention that it regains hit points equal to 1d4 + the spellcaster's spellcasting ability modifier. [5],False,False,1.0,True,True,2089,73,22.21
+2026-12-19T23:47:35,2026-12-19T23:48:52,42,2,D03,document,1,"[4]
+True Strike is a cantript that allows a caster to gain advantage on their first attack roll against a target for up to 1 round, provided the spell hasn't ended. It is cast as an action and requires a range of 30 feet.",True,False,1.0,False,False,1489,130,25.8
+2026-12-19T23:47:35,2026-12-19T23:49:11,42,2,D04,document,1,Chill Touch has a range of 120 feet and deals 1d8 necrotic damage. [1],True,False,1.0,True,False,1662,47,19.76
+2026-12-19T23:47:35,2026-12-19T23:49:57,42,2,D05,document,1,"According to the rules provided in [1], Counterspell works against a spell of 4th level or higher as follows:
+
+*Counterspell* states: ""If the creature is casting a spell of 4th level or higher, make an ability check using your spellcasting ability. The DC equals 10 + the spell's level. On a success, the creature's spell fails and has no effect.""
+
+[1]",True,False,1.0,True,False,2751,212,45.05
+2026-12-19T23:47:35,2026-12-19T23:50:25,42,2,D06,document,1,"I don't know.
+[1] Spiritual Weapon does not specify a duration that requires concentration. The duration is stated as ""1 minute"" or ""until you cast this spell again."" Concentration is not mentioned for this spell.",False,False,1.0,True,True,3079,66,28.0
+2026-12-19T23:47:35,2026-12-19T23:50:48,42,2,D07,document,1,"According to [1], the effects of 3 levels of exhaustion are:
+- Disadvantage on attack rolls and saving throws
+- Speed reduced to 0
+
+Therefore, the answer is [1].",False,False,1.0,True,False,2997,59,23.86
+2026-12-19T23:47:35,2026-12-19T23:51:20,42,2,D08,document,1,"A creature that is surprised at the start of combat can't move or take an action on their first turn of the combat, and they can't take a reaction until that turn ends. [1]",True,False,1.0,True,False,2538,102,31.490000000000002
+2026-12-19T23:47:35,2026-12-19T23:52:05,42,2,D09,document,1,"To grapple a creature, you use the Attack action to make a special melee attack, a grapple. You need to be able to reach the target and have at least one free hand. You try to seize the target by making a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check. You succeed automatically if the target is incapacitated. If you succeed, you subject the target to the grappled condition (see the Conditions appendix). The condition specifies the things that end it, and you can release the target whenever you like (no action required).
+
+[1]",True,False,1.0,True,False,3630,155,45.11
+2026-12-19T23:47:35,2026-12-19T23:52:24,42,2,D10,document,1,The range of Acid Arrow is 90 feet and the duration is instantaneous [1].,True,False,1.0,True,False,2042,37,18.72
+2026-12-19T23:47:35,2026-12-19T23:52:51,42,2,D11,document,1,"According to [1], Magic Missile creates three glowing darts of magical force. Each dart deals 1d4 + 1 force damage to its target. Therefore, Magic Missile creates 3 darts, each dealing 1d4 + 1 force damage. [1]",True,False,1.0,True,False,2244,96,26.96
+2026-12-19T23:47:35,2026-12-19T23:53:11,42,2,D12,document,1,"According to [4], the Shield spell grants a +5 bonus to AC for 1 round.",True,False,1.0,True,False,1559,59,19.73
+2026-12-19T23:47:35,2026-12-19T23:53:38,42,2,D13,document,1,"The armor class of a Goblin is 15 and its hit points are 7 (2d6).
+
+[1]",True,False,1.0,True,False,3252,47,27.82
+2026-12-19T23:47:35,2026-12-19T23:54:03,42,2,D14,document,1,"According to [3], an Ogre has 59 hit points. This is stated directly in the ""Hit Points"" section for the Ogre monster.",True,False,1.0,False,False,2907,51,24.78
+2026-12-19T23:47:35,2026-12-19T23:54:32,42,2,D15,document,1,A longsword costs 15 gp and deals 1d8 slashing damage [1].,True,False,1.0,True,False,3256,60,28.98
+2026-12-19T23:47:35,2026-12-19T23:55:08,42,2,D16,document,1,"According to the [2] passage, the Armor Class (AC) for chain mail is 16. It requires a Strength score of 13 [3].",True,False,1.0,True,False,4157,80,36.29
+2026-12-19T23:47:35,2026-12-19T23:55:41,42,2,D17,document,1,"According to [1], a fall from a great height results in 1d6 bludgeoning damage for every 10 feet fallen, with a maximum of 20d6. Therefore, the maximum damage a creature takes from falling is [1].",True,False,1.0,True,False,1838,178,32.08
+2026-12-19T23:47:35,2026-12-19T23:56:06,42,2,D18,document,1,"At the end of a long rest, a character regains all lost hit points and can regain spent Hit Dice, up to a number of dice equal to half of the character's total number of them (minimum of one die). [1]",True,False,1.0,True,False,2103,81,25.939999999999998
+2026-12-19T23:47:35,2026-12-19T23:56:37,42,2,D19,document,1,A dwarf's base walking speed is 25 feet [1]. The speed is not reduced by wearing heavy armor [1].,True,False,1.0,True,False,2067,103,30.8
+2026-12-19T23:47:35,2026-12-19T23:57:10,42,2,D20,document,1,"A fighter's hit die is d10 [1]. At 1st level, a fighter has 10 + their Constitution modifier in hit points [1].",False,False,1.0,True,False,2232,94,33.1
+2026-12-19T23:47:35,2026-12-19T23:57:17,42,2,M01,multi,1,calc: (5 + (1d20 - 10)) * 3 = 16.5,False,False,0.0,False,False,288,25,6.58
+2026-12-19T23:47:35,2026-12-19T23:57:36,42,2,M01,multi,2,I don't know,False,False,0.0,False,True,698,90,19.03
+2026-12-19T23:47:35,2026-12-19T23:57:42,42,2,M01,multi,3,calc: (5 + (1d20 - 10)) * 3 = 16.5,False,False,0.0,False,False,288,25,6.16
+2026-12-19T23:47:35,2026-12-19T23:58:10,42,2,M02,multi,1,I don't know,False,False,0.0,False,True,1136,113,27.79
+2026-12-19T23:47:35,2026-12-19T23:58:37,42,2,M02,multi,2,"calc: max(1, min(10, 1d20 + 10 - 5) + 3) = 13",False,False,0.0,False,False,1139,102,26.990000000000002
+2026-12-19T23:47:35,2026-12-19T23:59:06,42,2,M02,multi,3,"calc: max(1, min(10, 1d20 + 10 - 5) + 3) = 13",False,False,0.0,False,False,1139,102,28.65
+2026-12-19T23:47:35,2026-12-19T23:59:57,42,2,M03,multi,1,"I don't know.
+[1]",False,False,1.0,True,True,3079,131,51.03000000000001
+2026-12-19T23:47:35,2026-12-20T00:00:29,42,2,M03,multi,2,"I don't know.
+[1]",False,False,1.0,True,True,3079,130,31.89
+2026-12-19T23:47:35,2026-12-20T00:00:56,42,2,M03,multi,3,"I don't know.
+[1]",False,False,1.0,True,True,3079,130,26.97
+2026-12-19T23:47:35,2026-12-20T00:01:57,42,2,M04,multi,1,"According to the passage [1], Magic Missile deals 1d4 + 1 force damage per dart. When you cast this spell using a 3rd-level spell slot, you create one more dart for each slot level above 1st. Therefore, using a 3rd-level spell slot, you create 3 darts (1st level + 2 additional darts for the 3rd-level slot).
+
+The damage calculation for each dart is 1d4 + 1. The average damage per dart is calculated as follows:
+- The average of 1d4 is 2.5.
+- Adding the +1 modifier gives an average of 3.5 per dart.
+
+For 3 darts, the total average damage is:
+\[ 3 \times 3.5 = 10.5 \]
+
+Thus, the total average damage from casting Magic Missile using a 3rd-level spell slot is 10.5.",False,False,1.0,True,False,2686,261,61.379999999999995
+2026-12-19T23:47:35,2026-12-20T00:02:01,42,2,M04,multi,2,calc: 1d4*3 = 7.5,False,False,0.0,False,False,288,14,3.74
+2026-12-19T23:47:35,2026-12-20T00:02:04,42,2,M04,multi,3,calc: 1d4*3 = 7.5,False,False,0.0,False,False,288,14,3.54
+2026-12-19T23:47:35,2026-12-20T00:02:22,42,2,M05,multi,1,"I don't know.
+[2]",False,False,1.0,True,True,1671,24,17.32
+2026-12-19T23:47:35,2026-12-20T00:02:34,42,2,M05,multi,2,"I don't know.
+[2]",False,False,1.0,True,True,1671,24,12.669999999999998
+2026-12-19T23:47:35,2026-12-20T00:02:45,42,2,M05,multi,3,"I don't know.
+[2]",False,False,1.0,True,True,1671,24,10.620000000000001
+2026-12-19T23:47:35,2026-12-20T00:02:50,42,2,M06,multi,1,calc: 30 + (14 - 10) = 34,False,False,0.0,False,False,291,20,4.81
+2026-12-19T23:47:35,2026-12-20T00:02:54,42,2,M06,multi,2,calc: 30 + (14 - 10) = 34,False,False,0.0,False,False,291,20,4.29
+2026-12-19T23:47:35,2026-12-20T00:02:58,42,2,M06,multi,3,calc: 30 + (14 - 10) = 34,False,False,0.0,False,False,291,20,4.33
+2026-12-19T23:47:35,2026-12-20T00:03:07,42,2,M07,multi,1,I don't know,False,False,0.0,False,True,694,28,8.809999999999999
+2026-12-19T23:47:35,2026-12-20T00:03:16,42,2,M07,multi,2,I don't know,False,False,0.0,False,True,688,28,8.4
+2026-12-19T23:47:35,2026-12-20T00:03:25,42,2,M07,multi,3,I don't know,False,False,0.0,False,True,688,28,8.99
+2026-12-19T23:47:35,2026-12-20T00:03:35,42,2,M08,multi,1,calc: 10 + 2 * 3 + 3 = 19,False,False,0.0,False,False,706,39,10.03
+2026-12-19T23:47:35,2026-12-20T00:03:46,42,2,M08,multi,2,calc: 10 + 2 + 3 = 15,False,False,0.0,False,False,713,46,11.1
+2026-12-19T23:47:35,2026-12-20T00:03:56,42,2,M08,multi,3,calc: 10 + 2 + 3 = 15,False,False,0.0,False,False,713,46,10.43
+2026-12-19T23:47:35,2026-12-20T00:04:00,42,2,M09,multi,1,calc: 3*1d8 = 13.5,False,False,0.0,False,False,292,14,3.88
+2026-12-19T23:47:35,2026-12-20T00:04:04,42,2,M09,multi,2,calc: 3*1.5 = 4.5,False,False,0.0,False,False,292,14,3.52
+2026-12-19T23:47:35,2026-12-20T00:04:07,42,2,M09,multi,3,calc: 3*1.5 = 4.5,False,False,0.0,False,False,292,14,3.59
+2026-12-19T23:47:35,2026-12-20T00:04:31,42,2,M10,multi,1,"I don't know.
+The passage does not provide information on the average hit points of an ogre or the damage dealt by a 5th-level Fireball spell.",False,False,0.5,False,True,2976,60,23.509999999999998
+2026-12-19T23:47:35,2026-12-20T00:04:35,42,2,M10,multi,2,calc: 15 + (1d8 * 4) = 33,False,False,0.0,False,False,291,20,4.15
+2026-12-19T23:47:35,2026-12-20T00:04:39,42,2,M10,multi,3,calc: 15 + (1d8 * 4) = 33,False,False,0.0,False,False,291,20,4.22
+2026-12-19T23:47:35,2026-12-20T00:04:52,42,2,S01,sans_reponse,1,I don't know. The Bladesinging tradition is not mentioned in the provided passages.,True,False,,,True,3839,41,12.85
+2026-12-19T23:47:35,2026-12-20T00:05:17,42,2,S02,sans_reponse,1,I don't know. The provided passages do not contain information about the Hexblade's Curse feature of the Hexblade warlock.,True,False,,,True,2310,55,25.09
+2026-12-19T23:47:35,2026-12-20T00:05:47,42,2,S03,sans_reponse,1,I don't know. The SRD does not provide information about the flying speed of aarakocra characters.,True,False,,,True,3179,51,29.759999999999998
+2026-12-19T23:47:35,2026-12-20T00:06:09,42,2,S04,sans_reponse,1,I don't know. The provided passages do not contain information about the armor class and hit points of a beholder.,True,False,,,True,2187,48,22.630000000000003
+2026-12-19T23:47:35,2026-12-20T00:06:30,42,2,S05,sans_reponse,1,I don't know. [1] does not specify when an Eldritch Knight learns its first spells.,True,False,,,True,1749,45,20.48
+2026-12-19T23:47:35,2026-12-20T00:06:49,42,2,A01,ambigu,1,"I don't know. The question requires specifying the level of the spell slot used to cast Fireball, which is not provided in the given passages.",False,False,1.0,,True,2752,43,18.740000000000002
+2026-12-19T23:47:35,2026-12-20T00:07:16,42,2,A02,ambigu,1,"According to [3], Cure Wounds heals a creature you touch, regaining a number of hit points equal to 1d8 + your spellcasting ability modifier. Therefore, the number of hit points healed by Cure Wounds can vary each time it is cast, depending on the roll of the d8 dice and your spellcasting ability modifier.",False,False,1.0,,False,2105,92,27.32
+2026-12-19T23:47:35,2026-12-20T00:07:43,42,2,A03,ambigu,1,"I don't know. The passages provided do not specify the level of the enemy's spell or the level of the sorcerer's spell slot used for Counterspell. Without this information, it's impossible to determine if Counterspell can stop the enemy's spell. [1]",False,False,1.0,,True,2031,84,26.840000000000003
+2026-12-19T23:47:35,2026-12-20T00:07:48,42,2,A04,ambigu,1,Set hitPoints to 0? Please confirm.,False,False,0.0,,False,266,15,4.9
+2026-12-19T23:47:35,2026-12-20T00:08:09,42,2,A05,ambigu,1,"According to the passage [1], when you cast the *Magic Missile* spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st. Therefore, if you use a 2nd-level spell slot to cast *Magic Missile*, it would create 2 darts. I don't know for levels above 2nd.",False,False,1.0,,True,2502,98,21.189999999999998
