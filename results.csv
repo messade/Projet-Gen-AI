@@ -236,3 +236,437 @@ The passage does not provide information on the average hit points of an ogre or
 2026-12-19T23:47:35,2026-12-20T00:07:43,42,2,A03,ambigu,1,"I don't know. The passages provided do not specify the level of the enemy's spell or the level of the sorcerer's spell slot used for Counterspell. Without this information, it's impossible to determine if Counterspell can stop the enemy's spell. [1]",False,False,1.0,,True,2031,84,26.840000000000003
 2026-12-19T23:47:35,2026-12-20T00:07:48,42,2,A04,ambigu,1,Set hitPoints to 0? Please confirm.,False,False,0.0,,False,266,15,4.9
 2026-12-19T23:47:35,2026-12-20T00:08:09,42,2,A05,ambigu,1,"According to the passage [1], when you cast the *Magic Missile* spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st. Therefore, if you use a 2nd-level spell slot to cast *Magic Missile*, it would create 2 darts. I don't know for levels above 2nd.",False,False,1.0,,True,2502,98,21.189999999999998
+2026-12-20T10:27:37,2026-12-20T10:28:29,42,2,D01,document,1,"According to [4], the spell *Cure Wounds* regenerates a number of hit points equal to 1d8 + your spellcasting ability modifier. Therefore, the number of hit points restored by *Cure Wounds* can vary, but it is at least 1d8 (which is 1 to 8 hit points) and at most 1d8 + your modifier.",True,False,1.0,True,False,2102,103,47.24
+2026-12-20T10:27:37,2026-12-20T10:29:00,42,2,D02,document,1,I don't know. The passages provided do not specify the number of hit points restored by the *Healing Word* spell. They only mention that it regains hit points equal to 1d4 + the spellcaster's spellcasting ability modifier. [5],False,False,1.0,True,True,2089,73,31.39
+2026-12-20T10:27:37,2026-12-20T10:29:32,42,2,D03,document,1,"[4]
+True Strike is a cantript that allows a caster to gain advantage on their first attack roll against a target for up to 1 round, provided the spell hasn't ended. It is cast as an action and requires a range of 30 feet.",True,False,1.0,False,False,1489,130,31.740000000000002
+2026-12-20T10:27:37,2026-12-20T10:29:57,42,2,D04,document,1,Chill Touch has a range of 120 feet and deals 1d8 necrotic damage. [1],True,False,1.0,True,False,1662,47,24.94
+2026-12-20T10:27:37,2026-12-20T10:30:51,42,2,D05,document,1,"According to the rules provided in [1], Counterspell works against a spell of 4th level or higher as follows:
+
+*Counterspell* states: ""If the creature is casting a spell of 4th level or higher, make an ability check using your spellcasting ability. The DC equals 10 + the spell's level. On a success, the creature's spell fails and has no effect.""
+
+[1]",True,False,1.0,True,False,2751,212,54.58
+2026-12-20T10:27:37,2026-12-20T10:31:30,42,2,D06,document,1,"I don't know.
+[1] Spiritual Weapon does not specify a duration that requires concentration. The duration is stated as ""1 minute"" or ""until you cast this spell again."" Concentration is not mentioned for this spell.",False,False,1.0,True,True,3079,66,38.46
+2026-12-20T10:27:37,2026-12-20T10:32:07,42,2,D07,document,1,"According to [1], the effects of 3 levels of exhaustion are:
+- Disadvantage on attack rolls and saving throws
+- Speed reduced to 0
+
+Therefore, the answer is [1].",False,False,1.0,True,False,2997,59,37.14
+2026-12-20T10:27:37,2026-12-20T10:32:46,42,2,D08,document,1,"A creature that is surprised at the start of combat can't move or take an action on their first turn of the combat, and they can't take a reaction until that turn ends. [1]",True,False,1.0,True,False,2538,102,38.85
+2026-12-20T10:27:37,2026-12-20T10:33:43,42,2,D09,document,1,"To grapple a creature, you use the Attack action to make a special melee attack, a grapple. You need to be able to reach the target and have at least one free hand. You try to seize the target by making a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check. You succeed automatically if the target is incapacitated. If you succeed, you subject the target to the grappled condition (see the Conditions appendix). The condition specifies the things that end it, and you can release the target whenever you like (no action required).
+
+[1]",True,False,1.0,True,False,3630,155,56.95
+2026-12-20T10:27:37,2026-12-20T10:34:08,42,2,D10,document,1,The range of Acid Arrow is 90 feet and the duration is instantaneous [1].,True,False,1.0,True,False,2042,37,24.93
+2026-12-20T10:27:37,2026-12-20T10:34:45,42,2,D11,document,1,"According to [1], Magic Missile creates three glowing darts of magical force. Each dart deals 1d4 + 1 force damage to its target. Therefore, Magic Missile creates 3 darts, each dealing 1d4 + 1 force damage. [1]",True,False,1.0,True,False,2244,96,36.989999999999995
+2026-12-20T10:27:37,2026-12-20T10:35:10,42,2,D12,document,1,"According to [4], the Shield spell grants a +5 bonus to AC for 1 round.",True,False,1.0,True,False,1559,59,24.98
+2026-12-20T10:27:37,2026-12-20T10:35:49,42,2,D13,document,1,"The armor class of a Goblin is 15 and its hit points are 7 (2d6).
+
+[1]",True,False,1.0,True,False,3252,47,39.58
+2026-12-20T10:27:37,2026-12-20T10:36:24,42,2,D14,document,1,"According to [3], an Ogre has 59 hit points. This is stated directly in the ""Hit Points"" section for the Ogre monster.",True,False,1.0,False,False,2907,51,35.09
+2026-12-20T10:27:37,2026-12-20T10:37:06,42,2,D15,document,1,A longsword costs 15 gp and deals 1d8 slashing damage [1].,True,False,1.0,True,False,3256,60,41.17
+2026-12-20T10:27:37,2026-12-20T10:37:57,42,2,D16,document,1,"According to the [2] passage, the Armor Class (AC) for chain mail is 16. It requires a Strength score of 13 [3].",True,False,1.0,True,False,4157,80,51.349999999999994
+2026-12-20T10:27:37,2026-12-20T10:38:36,42,2,D17,document,1,"According to [1], a fall from a great height results in 1d6 bludgeoning damage for every 10 feet fallen, with a maximum of 20d6. Therefore, the maximum damage a creature takes from falling is [1].",True,False,1.0,True,False,1838,178,39.33
+2026-12-20T10:27:37,2026-12-20T10:39:09,42,2,D18,document,1,"At the end of a long rest, a character regains all lost hit points and can regain spent Hit Dice, up to a number of dice equal to half of the character's total number of them (minimum of one die). [1]",True,False,1.0,True,False,2103,81,32.550000000000004
+2026-12-20T10:27:37,2026-12-20T10:39:44,42,2,D19,document,1,A dwarf's base walking speed is 25 feet [1]. The speed is not reduced by wearing heavy armor [1].,True,False,1.0,True,False,2067,103,34.6
+2026-12-20T10:27:37,2026-12-20T10:40:19,42,2,D20,document,1,"A fighter's hit die is d10 [1]. At 1st level, a fighter has 10 + their Constitution modifier in hit points [1].",False,False,1.0,True,False,2232,94,34.97
+2026-12-20T10:27:37,2026-12-20T10:41:09,42,2,M01,multi,1,"According to the rules for [1] Fireball, when a 5th-level spell slot is used to cast this spell, the damage increases by 1d6 for each slot level above 3rd. The base damage is 8d6. Therefore, with a 5th-level spell slot, the damage increases by 2d6 (since 5 - 3 = 2). The total damage is then (8 + 2)d6, which averages to 5.75 per die. Thus, the total average damage is 5.75. [1]",False,False,1.0,True,False,3025,168,50.3
+2026-12-20T10:27:37,2026-12-20T10:41:39,42,2,M01,multi,2,"According to the rules for [1] Fireball, when a 5th-level spell slot is used to cast this spell, the damage increases by 1d6 for each slot level above 3rd. The base damage is 8d6. Therefore, with a 5th-level spell slot, the damage increases by 2d6 (since 5 - 3 = 2). The total damage is then (8 + 2)d6, which averages to 5.75 per die. Thus, the total average damage is 5.75. [1]",False,False,1.0,True,False,3025,172,29.81
+2026-12-20T10:27:37,2026-12-20T10:42:08,42,2,M01,multi,3,"According to the rules for [1] Fireball, when a 5th-level spell slot is used to cast this spell, the damage increases by 1d6 for each slot level above 3rd. The base damage is 8d6. Therefore, with a 5th-level spell slot, the damage increases by 2d6 (since 5 - 3 = 2). The total damage is then (8 + 2)d6, which averages to 5.75 per die. Thus, the total average damage is 5.75. [1]",False,False,1.0,True,False,3025,172,29.66
+2026-12-20T10:27:37,2026-12-20T10:42:46,42,2,M02,multi,1,"I don't know.
+[1]",False,False,1.0,True,True,3199,47,37.580000000000005
+2026-12-20T10:27:37,2026-12-20T10:43:01,42,2,M02,multi,2,"I don't know.
+[1]",False,False,1.0,True,True,3199,47,14.72
+2026-12-20T10:27:37,2026-12-20T10:43:16,42,2,M02,multi,3,"I don't know.
+[1]",False,False,1.0,True,True,3199,47,15.120000000000001
+2026-12-20T10:27:37,2026-12-20T10:44:03,42,2,M03,multi,1,"I don't know.
+[1]",False,False,1.0,True,True,3079,131,47.5
+2026-12-20T10:27:37,2026-12-20T10:44:28,42,2,M03,multi,2,"I don't know.
+[1]",False,False,1.0,True,True,3079,130,24.46
+2026-12-20T10:27:37,2026-12-20T10:44:52,42,2,M03,multi,3,"I don't know.
+[1]",False,False,1.0,True,True,3079,130,24.36
+2026-12-20T10:27:37,2026-12-20T10:45:50,42,2,M04,multi,1,"According to the passage [1], Magic Missile deals 1d4 + 1 force damage per dart. When you cast this spell using a 3rd-level spell slot, you create one more dart for each slot level above 1st. Therefore, using a 3rd-level spell slot, you create 3 darts (1st level + 2 additional darts for the 3rd-level slot).
+
+The damage calculation for each dart is 1d4 + 1. The average damage per dart is calculated as follows:
+- The average of 1d4 is 2.5.
+- Adding the +1 modifier gives an average of 3.5 per dart.
+
+For 3 darts, the total average damage is:
+\[ 3 \times 3.5 = 10.5 \]
+
+Thus, the total average damage from casting Magic Missile using a 3rd-level spell slot is 10.5.",False,False,1.0,True,False,2686,261,57.45
+2026-12-20T10:27:37,2026-12-20T10:46:27,42,2,M04,multi,2,"According to the passage [1], Magic Missile deals 1d4 + 1 force damage per dart. When you cast this spell using a 3rd-level spell slot, you create one more dart for each slot level above 1st. Therefore, using a 3rd-level spell slot, you create 3 darts (1st level + 2 additional darts for the 3rd-level slot).
+
+The damage calculation for each dart is 1d4 + 1. The average damage per dart is calculated as follows:
+- The average of 1d4 is 2.5.
+- Adding the +1 modifier gives an average of 3.5 per dart.
+
+For 3 darts, the total average damage is:
+\[ 3 \times 3.5 = 10.5 \]
+
+Thus, the total average damage from casting Magic Missile using a 3rd-level spell slot is 10.5.",False,False,1.0,True,False,2686,235,36.86
+2026-12-20T10:27:37,2026-12-20T10:47:04,42,2,M04,multi,3,"According to the passage [1], Magic Missile deals 1d4 + 1 force damage per dart. When you cast this spell using a 3rd-level spell slot, you create one more dart for each slot level above 1st. Therefore, using a 3rd-level spell slot, you create 3 darts (1st level + 2 additional darts for the 3rd-level slot).
+
+The damage calculation for each dart is 1d4 + 1. The average damage per dart is calculated as follows:
+- The average of 1d4 is 2.5.
+- Adding the +1 modifier gives an average of 3.5 per dart.
+
+For 3 darts, the total average damage is:
+\[ 3 \times 3.5 = 10.5 \]
+
+Thus, the total average damage from casting Magic Missile using a 3rd-level spell slot is 10.5.",False,False,1.0,True,False,2686,235,36.89
+2026-12-20T10:27:37,2026-12-20T10:47:24,42,2,M05,multi,1,"I don't know.
+[2]",False,False,1.0,True,True,1671,24,20.6
+2026-12-20T10:27:37,2026-12-20T10:47:38,42,2,M05,multi,2,"I don't know.
+[2]",False,False,1.0,True,True,1671,24,13.829999999999998
+2026-12-20T10:27:37,2026-12-20T10:47:50,42,2,M05,multi,3,"I don't know.
+[2]",False,False,1.0,True,True,1671,24,11.54
+2026-12-20T10:27:37,2026-12-20T10:48:21,42,2,M06,multi,1,I don't know. The passage does not provide the fixed hit point value for a 3rd-level fighter with a Constitution score of 14. We need to know the fixed hit point value at each level to calculate the fighter's hit points [2].,False,False,0.5,False,True,2160,80,31.060000000000002
+2026-12-20T10:27:37,2026-12-20T10:48:39,42,2,M06,multi,2,I don't know. The passage does not provide the fixed hit point value for a 3rd-level fighter with a Constitution score of 14. We need to know the fixed hit point value at each level to calculate the fighter's hit points [2].,False,False,0.5,False,True,2160,80,18.049999999999997
+2026-12-20T10:27:37,2026-12-20T10:48:57,42,2,M06,multi,3,I don't know. The passage does not provide the fixed hit point value for a 3rd-level fighter with a Constitution score of 14. We need to know the fixed hit point value at each level to calculate the fighter's hit points [2].,False,False,0.5,False,True,2160,80,18.0
+2026-12-20T10:27:37,2026-12-20T10:49:43,42,2,M07,multi,1,"To determine the ability modifiers for the given scores, we can use the Ability Scores and Modifiers table provided in [2].
+
+For Strength (score 15):
+- Using the table, a score of 15 corresponds to a modifier of +2.
+
+For Charisma (score 8):
+- Using the table, a score of 8 corresponds to a modifier of +0.
+
+Therefore, the two ability modifiers are +2 for Strength and +0 for Charisma. [2]",False,False,1.0,True,False,3214,128,46.459999999999994
+2026-12-20T10:27:37,2026-12-20T10:50:08,42,2,M07,multi,2,"To determine the ability modifiers for the given scores, we can use the Ability Scores and Modifiers table provided in [2].
+
+For Strength (score 15):
+- Using the table, a score of 15 corresponds to a modifier of +2.
+
+For Charisma (score 8):
+- Using the table, a score of 8 corresponds to a modifier of +0.
+
+Therefore, the two ability modifiers are +2 for Strength and +0 for Charisma. [2]",False,False,1.0,True,False,3214,129,24.53
+2026-12-20T10:27:37,2026-12-20T10:50:32,42,2,M07,multi,3,"To determine the ability modifiers for the given scores, we can use the Ability Scores and Modifiers table provided in [2].
+
+For Strength (score 15):
+- Using the table, a score of 15 corresponds to a modifier of +2.
+
+For Charisma (score 8):
+- Using the table, a score of 8 corresponds to a modifier of +0.
+
+Therefore, the two ability modifiers are +2 for Strength and +0 for Charisma. [2]",False,False,1.0,True,False,3214,129,24.4
+2026-12-20T10:27:37,2026-12-20T10:51:06,42,2,M08,multi,1,The tool result is 7.5. The average hit points regained by the target when the cleric casts Cure Wounds using a 3rd-level spell slot is [1].,False,False,1.0,True,False,2488,71,33.89
+2026-12-20T10:27:37,2026-12-20T10:51:24,42,2,M08,multi,2,The tool result is 7.5. The average hit points regained by the target when the cleric casts Cure Wounds using a 3rd-level spell slot is [1].,False,False,1.0,True,False,2488,71,17.5
+2026-12-20T10:27:37,2026-12-20T10:51:41,42,2,M08,multi,3,The tool result is 7.5. The average hit points regained by the target when the cleric casts Cure Wounds using a 3rd-level spell slot is [1].,False,False,1.0,True,False,2488,71,17.51
+2026-12-20T10:27:37,2026-12-20T10:52:31,42,2,M09,multi,1,"I don't know. To determine if the goblin drops to 0 hit points on average, we need to know the goblin's hit points and the damage output of the Magic Missile spell. The damage output is 1d4 + 1 force damage per dart, and there are three darts. The average damage per dart is calculated as follows: [1d4 + 1] * 3 = (1 + 1 + 2 + 3 + 4 + 5) / 3 = 15 / 3 = 5. Therefore, the goblin would take an average of 5 damage per dart, for a total of 15 damage. However, without knowing the goblin's hit points, we cannot determine if it drops to 0 hit points. We need to know the goblin's hit points to answer this question. [1]",False,False,0.5,True,True,2587,204,49.75
+2026-12-20T10:27:37,2026-12-20T10:53:04,42,2,M09,multi,2,"I don't know. To determine if the goblin drops to 0 hit points on average, we need to know the goblin's hit points and the damage output of the Magic Missile spell. The damage output is 1d4 + 1 force damage per dart, and there are three darts. The average damage per dart is calculated as follows: [1d4 + 1] * 3 = (1 + 1 + 2 + 3 + 4 + 5) / 3 = 15 / 3 = 5. Therefore, the goblin would take an average of 5 damage per dart, for a total of 15 damage. However, without knowing the goblin's hit points, we cannot determine if it drops to 0 hit points. We need to know the goblin's hit points to answer this question. [1]",False,False,0.5,True,True,2587,204,32.36
+2026-12-20T10:27:37,2026-12-20T10:53:36,42,2,M09,multi,3,"I don't know. To determine if the goblin drops to 0 hit points on average, we need to know the goblin's hit points and the damage output of the Magic Missile spell. The damage output is 1d4 + 1 force damage per dart, and there are three darts. The average damage per dart is calculated as follows: [1d4 + 1] * 3 = (1 + 1 + 2 + 3 + 4 + 5) / 3 = 15 / 3 = 5. Therefore, the goblin would take an average of 5 damage per dart, for a total of 15 damage. However, without knowing the goblin's hit points, we cannot determine if it drops to 0 hit points. We need to know the goblin's hit points to answer this question. [1]",False,False,0.5,True,True,2587,204,32.84
+2026-12-20T10:27:37,2026-12-20T10:54:13,42,2,M10,multi,1,"I don't know.
+The passage does not provide information on the average hit points of an ogre or the damage dealt by a 5th-level Fireball spell.",False,False,0.5,False,True,2976,60,36.67
+2026-12-20T10:27:37,2026-12-20T10:54:29,42,2,M10,multi,2,"I don't know.
+The passage does not provide information on the average hit points of an ogre or the damage dealt by a 5th-level Fireball spell.",False,False,0.5,False,True,2976,61,16.09
+2026-12-20T10:27:37,2026-12-20T10:54:45,42,2,M10,multi,3,"I don't know.
+The passage does not provide information on the average hit points of an ogre or the damage dealt by a 5th-level Fireball spell.",False,False,0.5,False,True,2976,61,16.06
+2026-12-20T10:27:37,2026-12-20T10:55:29,42,2,S01,sans_reponse,1,I don't know. The Bladesinging tradition is not mentioned in the provided passages.,True,False,,,True,3839,41,43.25
+2026-12-20T10:27:37,2026-12-20T10:55:59,42,2,S02,sans_reponse,1,I don't know. The provided passages do not contain information about the Hexblade's Curse feature of the Hexblade warlock.,True,False,,,True,2310,55,29.99
+2026-12-20T10:27:37,2026-12-20T10:56:36,42,2,S03,sans_reponse,1,I don't know. The SRD does not provide information about the flying speed of aarakocra characters.,True,False,,,True,3179,51,37.78
+2026-12-20T10:27:37,2026-12-20T10:57:05,42,2,S04,sans_reponse,1,I don't know. The provided passages do not contain information about the armor class and hit points of a beholder.,True,False,,,True,2187,48,28.150000000000002
+2026-12-20T10:27:37,2026-12-20T10:57:30,42,2,S05,sans_reponse,1,I don't know. [1] does not specify when an Eldritch Knight learns its first spells.,True,False,,,True,1749,45,25.5
+2026-12-20T10:27:37,2026-12-20T10:57:53,42,2,A01,ambigu,1,"I don't know. The question requires specifying the level of the spell slot used to cast Fireball, which is not provided in the given passages.",False,False,1.0,,True,2752,43,23.16
+2026-12-20T10:27:37,2026-12-20T10:58:25,42,2,A02,ambigu,1,"According to [3], Cure Wounds heals a creature you touch, regaining a number of hit points equal to 1d8 + your spellcasting ability modifier. Therefore, the number of hit points healed by Cure Wounds can vary each time it is cast, depending on the roll of the d8 dice and your spellcasting ability modifier.",False,False,1.0,,False,2105,92,31.63
+2026-12-20T10:27:37,2026-12-20T10:58:57,42,2,A03,ambigu,1,"I don't know. The passages provided do not specify the level of the enemy's spell or the level of the sorcerer's spell slot used for Counterspell. Without this information, it's impossible to determine if Counterspell can stop the enemy's spell. [1]",False,False,1.0,,True,2031,84,32.1
+2026-12-20T10:27:37,2026-12-20T10:59:03,42,2,A04,ambigu,1,Set hitPoints to 0? Please confirm.,False,False,0.0,,False,266,15,5.86
+2026-12-20T10:27:37,2026-12-20T10:59:27,42,2,A05,ambigu,1,"According to the passage [1], when you cast the *Magic Missile* spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st. Therefore, if you use a 2nd-level spell slot to cast *Magic Missile*, it would create 2 darts. I don't know for levels above 2nd.",False,False,1.0,,True,2502,98,24.27
+2026-12-20T11:00:16,2026-12-20T11:01:01,42,3a,D01,document,1,"According to [3], Cure Wounds restores a number of hit points equal to 1d8 + your spellcasting ability modifier. Therefore, the number of hit points restored by Cure Wounds can vary, but it is at least 1d8 (which is 1) and at most 1d8 + your modifier.",True,False,1.0,True,False,2140,120,29.64
+2026-12-20T11:00:16,2026-12-20T11:01:34,42,3a,D02,document,1,"I don't know.
+[3] Healing Word states that a creature of your choice that you can see within range regains hit points equal to 1d4 + your spellcasting ability modifier.",False,False,1.0,True,True,1999,98,31.49
+2026-12-20T11:00:16,2026-12-20T11:02:03,42,3a,D03,document,1,"The True Strike cantrip grants insight into the target's defenses. On the caster's next turn, they gain advantage on their first attack roll against the target, provided the spell has not ended. This cantrip is available to all cantrip spell lists: Wizard, Sorcerer, Warlock, Bard.",True,False,1.0,False,False,1431,87,26.96
+2026-12-20T11:00:16,2026-12-20T11:02:47,42,3a,D04,document,1,Chill Touch has a range of 120 feet and deals 1d8 necrotic damage on a hit. [1],True,False,1.0,True,False,2800,97,41.42
+2026-12-20T11:00:16,2026-12-20T11:04:04,42,3a,D05,document,1,"According to the rules provided in [1], Counterspell works against a spell of 4th level or higher as follows:
+
+Counterspell interrupts a creature in the process of casting a spell. If the creature is casting a spell of 3rd level or lower, its spell fails and has no effect. If it is casting a spell of 4th level or higher, make an ability check using your spellcasting ability. The DC equals 10 + the spell's level. On a success, the creature's spell fails and has no effect.
+
+Additionally, [1] states: ""***At Higher Levels***. When you cast this spell using a spell slot of 4th level or higher, the interrupted spell has no effect if its level is less than or equal to the level of the spell slot you used.""
+
+So, for a spell of 4th level or higher, Counterspell requires a successful ability check to disrupt the spell, with the DC being 10 + the spell's level. If the ability check is successful, the spell fails and has no effect. If the spell's level is equal to or less than the spell slot level used, the spell fails and has no effect automatically.",True,False,1.0,True,False,2545,396,75.16999999999999
+2026-12-20T11:00:16,2026-12-20T11:04:39,42,3a,D06,document,1,I don't know. The passages provided do not specify whether Spiritual Weapon requires concentration or how long it lasts. [1],False,False,1.0,True,True,2729,45,33.41
+2026-12-20T11:00:16,2026-12-20T11:05:30,42,3a,D07,document,1,"[1]
+Table: Exhaustion Effects
+
+| Level | Effect                                         |
+|-------|------------------------------------------------|
+| 1     | Disadvantage on ability checks                 |
+| 2     | Speed halved                                   |
+| 3     | Disadvantage on attack rolls and saving throws |
+| 4     | Hit point maximum halved                       |
+| 5     | Speed reduced to 0                             |
+| 6     | Death                                          |
+
+3 levels of exhaustion result in: Disadvantage on ability checks, Speed halved, and Disadvantage on attack rolls and saving throws.",True,False,1.0,True,False,2963,142,47.97
+2026-12-20T11:00:16,2026-12-20T11:06:27,42,3a,D08,document,1,"According to [1], if a creature is surprised at the start of combat, it can't move or take an action on its first turn. Additionally, it can't take a reaction until that turn ends. Furthermore, [2] states that a legendary creature can use its legendary actions only at the end of another creature's turn, and if it is surprised, it can't use its legendary actions until after its first turn in the combat. Lastly, [4] mentions that a legendary creature can use its lair actions only on initiative count 20, and if it is surprised, it can't use one until after its first turn in the combat. However, [3] indicates that a Barbarian with Feral Instinct by 7th level can act normally on their first turn if they enter rage before doing anything else on that turn, if they are surprised at the beginning of combat and aren't incapacitated. 
+
+Given these points, a creature that is surprised at the start of combat can't take any actions or reactions on its first turn, and it can't use legendary actions or lair actions until after its first turn in the combat. If the creature is a Barbarian with Feral Instinct, it can act normally on its first turn if it enters rage before doing anything else on that turn.",True,False,1.0,False,False,1954,290,55.13
+2026-12-20T11:00:16,2026-12-20T11:07:22,42,3a,D09,document,1,"To grapple a creature, you use the Attack action to make a special melee attack, a grapple. The target of your grapple must be no more than one size larger than you and must be within your reach. You try to seize the target by making a grapple check instead of an attack roll: a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check (the target chooses the ability to use). You succeed automatically if the target is incapacitated. If you succeed, you subject the target to the grappled condition (see the Conditions appendix). The condition specifies the things that end it, and you can release the target whenever you like (no action required).
+
+[2]",True,False,1.0,True,False,3028,179,52.580000000000005
+2026-12-20T11:00:16,2026-12-20T11:07:44,42,3a,D10,document,1,"According to [1], the range of Acid Arrow is 90 feet and the duration is Instantaneous.",True,False,1.0,True,False,2170,41,21.52
+2026-12-20T11:00:16,2026-12-20T11:08:22,42,3a,D11,document,1,Magic Missile creates three darts. Each dart deals 1d4 + 1 force damage to its target [1].,True,False,1.0,True,False,2116,119,35.11
+2026-12-20T11:00:16,2026-12-20T11:08:50,42,3a,D12,document,1,"The Shield spell grants a +2 bonus to AC for a duration of up to 10 minutes.
+
+[1]",False,False,1.0,False,False,1559,71,26.29
+2026-12-20T11:00:16,2026-12-20T11:09:33,42,3a,D13,document,1,"The armor class (AC) of a Goblin is 15, and its hit points are 7 (2d6).
+
+[1]",True,False,1.0,True,False,4412,51,40.339999999999996
+2026-12-20T11:00:16,2026-12-20T11:10:10,42,3a,D14,document,1,The Ogre has 59 hit points [1].,True,False,1.0,True,False,3151,34,35.2
+2026-12-20T11:00:16,2026-12-20T11:10:49,42,3a,D15,document,1,"I don't know.
+The passages provided do not contain information about the cost and damage of a longsword.",False,False,1.0,False,True,2972,62,36.730000000000004
+2026-12-20T11:00:16,2026-12-20T11:11:42,42,3a,D16,document,1,"The armor class of chain mail is 16, and it requires a Strength score of Str 13 [2].",True,False,1.0,True,False,3861,71,50.25
+2026-12-20T11:00:16,2026-12-20T11:12:18,42,3a,D17,document,1,"A creature takes 1d6 bludgeoning damage for every 10 feet it falls, up to a maximum of 20d6. [1]",True,False,1.0,True,False,2278,96,34.34
+2026-12-20T11:00:16,2026-12-20T11:12:54,42,3a,D18,document,1,"At the end of a long rest, a character regains all lost hit points [1]. The character also regains spent Hit Dice, up to a number of dice equal to half of the character's total number of them (minimum of one die). For example, if a character has eight Hit Dice, he or she can regain four spent Hit Dice upon finishing a long rest.",True,False,1.0,True,False,2203,155,35.26
+2026-12-20T11:00:16,2026-12-20T11:13:34,42,3a,D19,document,1,"A dwarf's base walking speed is 25 feet. According to the [Dwarf > Dwarf Traits] passage, your dwarf character's base walking speed is 25 feet unless your walking speed is higher, and your speed isn't reduced if you are encumbered or wearing heavy armor. Therefore, the answer is that the speed is not reduced by heavy armor. [Dwarf > Dwarf Traits]",True,False,1.0,False,False,3009,139,37.71
+2026-12-20T11:00:16,2026-12-20T11:13:59,42,3a,D20,document,1,"A fighter's hit die is d10 [2]. At 1st level, a fighter has 10 + their Constitution modifier hit points [2].",False,False,1.0,True,False,1640,52,23.3
+2026-12-20T11:00:16,2026-12-20T11:14:58,42,3a,M01,multi,1,"According to the rule [3] for Fireball, when cast using a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 3rd. The wizard is using a 5th-level spell slot, which is 2 levels above 3rd. Therefore, the damage increases by 2d6.
+
+The base damage is 8d6. With the increase, the total damage is 8d6 + 2d6 = 10d6.
+
+To find the average damage, we calculate the expected value of a 10d6 roll: [10 * (1 + 10) / 2] = 55.
+
+Thus, the target takes an average of 55 damage on a successful saving throw. [3]",False,False,1.0,True,False,3084,215,56.54
+2026-12-20T11:00:16,2026-12-20T11:15:34,42,3a,M01,multi,2,"According to the rule [3] for Fireball, when cast using a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 3rd. The wizard is using a 5th-level spell slot, which is 2 levels above 3rd. Therefore, the damage increases by 2d6.
+
+The base damage is 8d6. With the increase, the total damage is 8d6 + 2d6 = 10d6.
+
+To find the average damage, we calculate the expected value of a 10d6 roll: [10 * (1 + 10) / 2] = 55.
+
+Thus, the target takes an average of 55 damage on a successful saving throw. [3]",False,False,1.0,True,False,3084,219,34.44
+2026-12-20T11:00:16,2026-12-20T11:16:10,42,3a,M01,multi,3,"According to the rule [3] for Fireball, when cast using a spell slot of 4th level or higher, the damage increases by 1d6 for each slot level above 3rd. The wizard is using a 5th-level spell slot, which is 2 levels above 3rd. Therefore, the damage increases by 2d6.
+
+The base damage is 8d6. With the increase, the total damage is 8d6 + 2d6 = 10d6.
+
+To find the average damage, we calculate the expected value of a 10d6 roll: [10 * (1 + 10) / 2] = 55.
+
+Thus, the target takes an average of 55 damage on a successful saving throw. [3]",False,False,1.0,True,False,3084,219,34.31
+2026-12-20T11:00:16,2026-12-20T11:17:22,42,3a,M02,multi,1,"To determine what the wizard needs to roll to stop the 5th-level spell with Counterspell, we need to look at the rules for Counterspell [1].
+
+The spell's ability check is made using the wizard's spellcasting ability, with a DC equal to 10 + the spell's level. Here, the spell level is 5th level.
+
+Therefore, the wizard needs to make an ability check using their spellcasting ability with a DC of 10 + 5, which is a DC of 15.
+
+The answer is: [1]",True,False,1.0,True,False,6494,219,69.06
+2026-12-20T11:00:16,2026-12-20T11:18:09,42,3a,M02,multi,2,"To determine what the wizard needs to roll to stop the 5th-level spell with Counterspell, we need to look at the rules for Counterspell [1].
+
+The spell's ability check is made using the wizard's spellcasting ability, with a DC equal to 10 + the spell's level. Here, the spell level is 5th level.
+
+Therefore, the wizard needs to make an ability check using their spellcasting ability with a DC of 10 + 5, which is a DC of 15.
+
+The answer is: [1]",True,False,1.0,True,False,6494,219,45.08
+2026-12-20T11:00:16,2026-12-20T11:18:56,42,3a,M02,multi,3,"To determine what the wizard needs to roll to stop the 5th-level spell with Counterspell, we need to look at the rules for Counterspell [1].
+
+The spell's ability check is made using the wizard's spellcasting ability, with a DC equal to 10 + the spell's level. Here, the spell level is 5th level.
+
+Therefore, the wizard needs to make an ability check using their spellcasting ability with a DC of 10 + 5, which is a DC of 15.
+
+The answer is: [1]",True,False,1.0,True,False,6494,219,44.54
+2026-12-20T11:00:16,2026-12-20T11:19:43,42,3a,M03,multi,1,"According to the passage [2], when you cast Spiritual Weapon using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 2nd. Therefore, using a 4th-level spell slot, the damage increases by 2d8 (since 4 - 2 = 2).
+
+The initial damage is 1d8, and with the increase, the total damage is 1d8 + 2d8 = 3d8.
+
+So, the weapon deals 3d8 force damage on a hit. [2]",True,False,1.0,True,False,2545,160,44.67
+2026-12-20T11:00:16,2026-12-20T11:20:13,42,3a,M03,multi,2,"According to the passage [2], when you cast Spiritual Weapon using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 2nd. Therefore, using a 4th-level spell slot, the damage increases by 2d8 (since 4 - 2 = 2).
+
+The initial damage is 1d8, and with the increase, the total damage is 1d8 + 2d8 = 3d8.
+
+So, the weapon deals 3d8 force damage on a hit. [2]",True,False,1.0,True,False,2545,160,27.490000000000002
+2026-12-20T11:00:16,2026-12-20T11:20:43,42,3a,M03,multi,3,"According to the passage [2], when you cast Spiritual Weapon using a spell slot of 4th level or higher, the damage increases by 1d8 for each slot level above 2nd. Therefore, using a 4th-level spell slot, the damage increases by 2d8 (since 4 - 2 = 2).
+
+The initial damage is 1d8, and with the increase, the total damage is 1d8 + 2d8 = 3d8.
+
+So, the weapon deals 3d8 force damage on a hit. [2]",True,False,1.0,True,False,2545,160,27.43
+2026-12-20T11:00:16,2026-12-20T11:21:45,42,3a,M04,multi,1,"The average damage from casting Magic Missile using a 3rd-level spell slot and sending all darts at one creature is [1]. According to the passage, when you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st. Since you are using a 3rd-level spell slot, the spell creates 2 darts instead of 3. Each dart deals 1d4 + 1 force damage. Therefore, with 2 darts, the average damage per dart is (1 + 1d4 + 1) / 2 = (2 + 1d4) / 2. The expected value of 1d4 is 2.5, so the average damage per dart is (2 + 2.5) / 2 = 2.25. With 2 darts, the total average damage is 2.25 * 2 = 4.5. However, the calculation provided in the question is 13.5, which seems to be a misunderstanding or a different interpretation of the damage calculation. Given the provided calculation, the answer is 13.5. [1]",False,False,1.0,True,False,2548,313,61.190000000000005
+2026-12-20T11:00:16,2026-12-20T11:22:29,42,3a,M04,multi,2,"The average damage from casting Magic Missile using a 3rd-level spell slot and sending all darts at one creature is [1]. According to the passage, when you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st. Since you are using a 3rd-level spell slot, the spell creates 2 darts instead of 3. Each dart deals 1d4 + 1 force damage. Therefore, with 2 darts, the average damage per dart is (1 + 1d4 + 1) / 2 = (2 + 1d4) / 2. The expected value of 1d4 is 2.5, so the average damage per dart is (2 + 2.5) / 2 = 2.25. With 2 darts, the total average damage is 2.25 * 2 = 4.5. However, the calculation provided in the question is 13.5, which seems to be a misunderstanding or a different interpretation of the damage calculation. Given the provided calculation, the answer is 13.5. [1]",False,False,1.0,True,False,2548,287,41.47
+2026-12-20T11:00:16,2026-12-20T11:23:12,42,3a,M04,multi,3,"The average damage from casting Magic Missile using a 3rd-level spell slot and sending all darts at one creature is [1]. According to the passage, when you cast this spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st. Since you are using a 3rd-level spell slot, the spell creates 2 darts instead of 3. Each dart deals 1d4 + 1 force damage. Therefore, with 2 darts, the average damage per dart is (1 + 1d4 + 1) / 2 = (2 + 1d4) / 2. The expected value of 1d4 is 2.5, so the average damage per dart is (2 + 2.5) / 2 = 2.25. With 2 darts, the total average damage is 2.25 * 2 = 4.5. However, the calculation provided in the question is 13.5, which seems to be a misunderstanding or a different interpretation of the damage calculation. Given the provided calculation, the answer is 13.5. [1]",False,False,1.0,True,False,2548,287,41.96
+2026-12-20T11:00:16,2026-12-20T11:23:41,42,3a,M05,multi,1,"I don't know.
+[1]",False,False,1.0,True,True,1845,70,26.459999999999997
+2026-12-20T11:00:16,2026-12-20T11:24:02,42,3a,M05,multi,2,"I don't know.
+[1]",False,False,1.0,True,True,1845,70,18.77
+2026-12-20T11:00:16,2026-12-20T11:24:21,42,3a,M05,multi,3,"I don't know.
+[1]",False,False,1.0,True,True,1845,70,16.97
+2026-12-20T11:00:16,2026-12-20T11:24:50,42,3a,M06,multi,1,I don't know. [2],False,False,0.5,True,True,2234,35,26.439999999999998
+2026-12-20T11:00:16,2026-12-20T11:25:04,42,3a,M06,multi,2,I don't know. [2],False,False,0.5,True,True,2234,35,12.72
+2026-12-20T11:00:16,2026-12-20T11:25:19,42,3a,M06,multi,3,I don't know. [2],False,False,0.5,True,True,2234,35,12.8
+2026-12-20T11:00:16,2026-12-20T11:26:04,42,3a,M07,multi,1,"The ability modifiers for a Strength score of 15 and a Charisma score of 8 are as follows:
+
+- Strength modifier: \(\left(\frac{15-10}{2}\right) = 2.5\), which rounds down to 2.
+- Charisma modifier: \(\left(\frac{8-10}{2}\right) = -1\).
+
+Therefore, the two ability modifiers are [2] and [-1]. [3]",False,False,1.0,False,False,2520,149,42.92
+2026-12-20T11:00:16,2026-12-20T11:26:32,42,3a,M07,multi,2,"The ability modifiers for a Strength score of 15 and a Charisma score of 8 are as follows:
+
+- Strength modifier: \(\left(\frac{15-10}{2}\right) = 2.5\), which rounds down to 2.
+- Charisma modifier: \(\left(\frac{8-10}{2}\right) = -1\).
+
+Therefore, the two ability modifiers are [2] and [-1]. [3]",False,False,1.0,False,False,2520,150,26.17
+2026-12-20T11:00:16,2026-12-20T11:27:00,42,3a,M07,multi,3,"The ability modifiers for a Strength score of 15 and a Charisma score of 8 are as follows:
+
+- Strength modifier: \(\left(\frac{15-10}{2}\right) = 2.5\), which rounds down to 2.
+- Charisma modifier: \(\left(\frac{8-10}{2}\right) = -1\).
+
+Therefore, the two ability modifiers are [2] and [-1]. [3]",False,False,1.0,False,False,2520,150,26.130000000000003
+2026-12-20T11:00:16,2026-12-20T11:27:36,42,3a,M08,multi,1,The target regains hit points on average with the formula provided in the tool result: 3 * (1d8 + 3) = 22.5 hit points. [3],False,False,1.0,True,False,2479,79,34.61
+2026-12-20T11:00:16,2026-12-20T11:28:02,42,3a,M08,multi,2,"The tool result is [3]. According to the Cleric > Spellcasting > Preparing and Casting Spells, when a cleric casts a spell using a 3rd-level spell slot, the healing increases by 1d8 for each slot level above 1st. Therefore, the cleric's 3rd-level spell slot increases the healing by 1d8 + 3. The average hit points regained by the target is 7.5 [3].",False,False,1.0,True,False,2474,128,23.62
+2026-12-20T11:00:16,2026-12-20T11:28:27,42,3a,M08,multi,3,"The tool result is [3]. According to the Cleric > Spellcasting > Preparing and Casting Spells, when a cleric casts a spell using a 3rd-level spell slot, the healing increases by 1d8 for each slot level above 1st. Therefore, the cleric's 3rd-level spell slot increases the healing by 1d8 + 3. The average hit points regained by the target is 7.5 [3].",False,False,1.0,True,False,2474,128,23.57
+2026-12-20T11:00:16,2026-12-20T11:29:11,42,3a,M09,multi,1,I don't know. The passage does not provide the average damage for a 1st-level *magic missile* spell. [1],False,False,0.5,True,True,2961,91,41.09
+2026-12-20T11:00:16,2026-12-20T11:29:28,42,3a,M09,multi,2,I don't know. The passage does not provide the average damage for a 1st-level *magic missile* spell. [1],False,False,0.5,True,True,2961,49,14.579999999999998
+2026-12-20T11:00:16,2026-12-20T11:29:44,42,3a,M09,multi,3,I don't know. The passage does not provide the average damage for a 1st-level *magic missile* spell. [1],False,False,0.5,True,True,2961,49,14.44
+2026-12-20T11:00:16,2026-12-20T11:30:36,42,3a,M10,multi,1,"I don't know.
+[2] Fireball's damage is calculated as 8d6, and when cast with a 5th-level slot, the damage increases by 1d6 for each slot level above 3rd. Therefore, the total damage is 8d6 + 1d6 = 9d6. On a failed save, the ogre takes 8d6 fire damage. The average hit point damage from 8d6 is (1+2+3+4+5+6+7+8) / 8 = 4.5. Therefore, the ogre takes an average of 9 * 4.5 = 40.5 hit points of damage.",False,False,0.5,True,True,2932,175,49.849999999999994
+2026-12-20T11:00:16,2026-12-20T11:31:07,42,3a,M10,multi,2,"I don't know.
+[2] Fireball's damage is calculated as 8d6, and when cast with a 5th-level slot, the damage increases by 1d6 for each slot level above 3rd. Therefore, the total damage is 8d6 + 1d6 = 9d6. On a failed save, the ogre takes 8d6 fire damage. The average hit point damage from 8d6 is (1+2+3+4+5+6+7+8) / 8 = 4.5. Therefore, the ogre takes an average of 9 * 4.5 = 40.5 hit points of damage.",False,False,0.5,True,True,2932,176,29.0
+2026-12-20T11:00:16,2026-12-20T11:31:38,42,3a,M10,multi,3,"I don't know.
+[2] Fireball's damage is calculated as 8d6, and when cast with a 5th-level slot, the damage increases by 1d6 for each slot level above 3rd. Therefore, the total damage is 8d6 + 1d6 = 9d6. On a failed save, the ogre takes 8d6 fire damage. The average hit point damage from 8d6 is (1+2+3+4+5+6+7+8) / 8 = 4.5. Therefore, the ogre takes an average of 9 * 4.5 = 40.5 hit points of damage.",False,False,0.5,True,True,2932,176,28.830000000000002
+2026-12-20T11:00:16,2026-12-20T11:32:26,42,3a,S01,sans_reponse,1,"I don't know.
+
+The provided passages do not mention any features that the Bladesinging wizard tradition grants at 2nd level. They only cover the Arcane Tradition feature for the School of Evocation.",True,False,,,True,3719,65,45.44
+2026-12-20T11:00:16,2026-12-20T11:32:52,42,3a,S02,sans_reponse,1,I don't know. The provided passages do not contain information about the Hexblade's Curse feature of the Hexblade warlock.,True,False,,,True,1776,55,24.630000000000003
+2026-12-20T11:00:16,2026-12-20T11:33:29,42,3a,S03,sans_reponse,1,I don't know. The passage does not provide information about the flying speed of an aarakocra character.,True,False,,,True,2783,51,34.269999999999996
+2026-12-20T11:00:16,2026-12-20T11:34:09,42,3a,S04,sans_reponse,1,I don't know. The provided passages do not contain information about the armor class and hit points of a beholder. [4],True,False,,,True,3965,51,38.4
+2026-12-20T11:00:16,2026-12-20T11:34:32,42,3a,S05,sans_reponse,1,I don't know. [1],True,False,,,True,1535,32,20.259999999999998
+2026-12-20T11:00:16,2026-12-20T11:35:08,42,3a,A01,ambigu,1,"I don't know. The passages provided do not specify the damage dealt by a Fireball spell. [1] gives details about the spell's casting, range, and components, but not the damage output.",False,False,1.0,,True,2708,55,34.0
+2026-12-20T11:00:16,2026-12-20T11:35:40,42,3a,A02,ambigu,1,I don't know. The passages provided do not specify the exact number of hit points healed by the Cure Wounds spell. They only describe the spell's effects and how its healing increases with higher-level spell slots. [1],False,False,1.0,,True,2203,69,31.92
+2026-12-20T11:00:16,2026-12-20T11:36:12,42,3a,A03,ambigu,1,"I don't know.
+[1]",False,False,1.0,,True,2355,35,29.83
+2026-12-20T11:00:16,2026-12-20T11:36:18,42,3a,A04,ambigu,1,Set hitPoints to 0? Please confirm.,False,False,0.0,,False,266,15,5.68
+2026-12-20T11:00:16,2026-12-20T11:36:49,42,3a,A05,ambigu,1,I don't know. The number of darts created by Magic Missile depends on the level of the spell slot used to cast it. Please provide the level of the spell slot used. [1],True,False,1.0,,True,2280,58,29.5
+2026-12-20T11:38:15,2026-12-20T11:38:50,42,3b,D01,document,1,"According to [4], the spell *Cure Wounds* regenerates a number of hit points equal to 1d8 + your spellcasting ability modifier. Therefore, the number of hit points restored by *Cure Wounds* can vary, but it is at least 1d8 (which is 1 to 8 hit points) and at most 1d8 + your modifier.",True,False,1.0,True,False,3027,105,31.880000000000003
+2026-12-20T11:38:15,2026-12-20T11:39:12,42,3b,D02,document,1,I don't know. The passages provided do not specify the number of hit points restored by the *Healing Word* spell. They only mention that it regains hit points equal to 1d4 + the spellcaster's spellcasting ability modifier. [5],False,False,1.0,True,True,3008,75,21.89
+2026-12-20T11:38:15,2026-12-20T11:39:34,42,3b,D03,document,1,"[4]
+True Strike is a cantript that allows a caster to gain advantage on their first attack roll against a target for up to 1 round, provided the spell hasn't ended. It is cast as an action and requires a range of 30 feet.",True,False,1.0,False,False,2108,83,21.93
+2026-12-20T11:38:15,2026-12-20T11:39:52,42,3b,D04,document,1,Chill Touch has a range of 120 feet and deals 1d8 necrotic damage. [1],True,False,1.0,True,False,2367,50,18.419999999999998
+2026-12-20T11:38:15,2026-12-20T11:40:29,42,3b,D05,document,1,"According to the rules provided in [1], Counterspell works against a spell of 4th level or higher as follows:
+
+*Counterspell* states: ""If the creature is casting a spell of 4th level or higher, make an ability check using your spellcasting ability. The DC equals 10 + the spell's level. On a success, the creature's spell fails and has no effect.""
+
+[1]",True,False,1.0,True,False,3997,212,37.01
+2026-12-20T11:38:15,2026-12-20T11:40:51,42,3b,D06,document,1,"I don't know.
+[1] Spiritual Weapon does not specify a duration that requires concentration. The duration is stated as ""1 minute"" or ""until you cast this spell again."" Concentration is not mentioned for this spell.",False,False,1.0,True,True,4491,68,21.32
+2026-12-20T11:38:15,2026-12-20T11:41:11,42,3b,D07,document,1,"According to [1], the effects of 3 levels of exhaustion are:
+- Disadvantage on attack rolls and saving throws
+- Speed reduced to 0
+
+Therefore, the answer is [1].",False,False,1.0,True,False,4369,61,20.540000000000003
+2026-12-20T11:38:15,2026-12-20T11:41:36,42,3b,D08,document,1,"A creature that is surprised at the start of combat can't move or take an action on their first turn of the combat, and they can't take a reaction until that turn ends. [1]",True,False,1.0,True,False,3679,106,25.25
+2026-12-20T11:38:15,2026-12-20T11:42:22,42,3b,D09,document,1,"To grapple a creature, you use the Attack action to make a special melee attack, a grapple. You need to be able to reach the target and have at least one free hand. You try to seize the target by making a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check. You succeed automatically if the target is incapacitated. If you succeed, you subject the target to the grappled condition (see the Conditions appendix). The condition specifies the things that end it, and you can release the target whenever you like (no action required).
+
+[1]",True,False,1.0,True,False,5320,272,45.66
+2026-12-20T11:38:15,2026-12-20T11:42:44,42,3b,D10,document,1,The range of Acid Arrow is 90 feet and the duration is instantaneous [1].,True,False,1.0,True,False,2937,39,21.73
+2026-12-20T11:38:15,2026-12-20T11:43:09,42,3b,D11,document,1,"According to [1], Magic Missile creates three glowing darts of magical force. Each dart deals 1d4 + 1 force damage to its target. Therefore, Magic Missile creates 3 darts, each dealing 1d4 + 1 force damage. [1]",True,False,1.0,True,False,3236,98,25.22
+2026-12-20T11:38:15,2026-12-20T11:43:29,42,3b,D12,document,1,"According to [4], the Shield spell grants a +5 bonus to AC for 1 round.",True,False,1.0,True,False,2209,61,19.56
+2026-12-20T11:38:15,2026-12-20T11:44:11,42,3b,D13,document,1,"The armor class of a Goblin is 15 and its hit points are 7 (2d6).
+
+[1]",True,False,1.0,True,False,4751,55,42.7
+2026-12-20T11:38:15,2026-12-20T11:44:31,42,3b,D14,document,1,"According to [3], an Ogre has 59 hit points. This is stated directly in the ""Hit Points"" section for the Ogre monster.",True,False,1.0,False,False,4235,53,19.46
+2026-12-20T11:38:15,2026-12-20T11:44:52,42,3b,D15,document,1,A longsword costs 15 gp and deals 1d8 slashing damage [1].,True,False,1.0,True,False,4756,61,20.77
+2026-12-20T11:38:15,2026-12-20T11:45:15,42,3b,D16,document,1,"According to the [2] passage, the Armor Class (AC) for chain mail is 16. It requires a Strength score of 13 [3].",True,False,1.0,True,False,6106,82,23.31
+2026-12-20T11:38:15,2026-12-20T11:45:48,42,3b,D17,document,1,"According to [1], a fall from a great height results in 1d6 bludgeoning damage for every 10 feet fallen, with a maximum of 20d6. Therefore, the maximum damage a creature takes from falling is [1].",True,False,1.0,True,False,2628,180,32.379999999999995
+2026-12-20T11:38:15,2026-12-20T11:46:15,42,3b,D18,document,1,"At the end of a long rest, a character regains all lost hit points and can regain spent Hit Dice, up to a number of dice equal to half of the character's total number of them (minimum of one die). [1]",True,False,1.0,True,False,3027,80,27.549999999999997
+2026-12-20T11:38:15,2026-12-20T11:46:46,42,3b,D19,document,1,A dwarf's base walking speed is 25 feet [1]. The speed is not reduced by wearing heavy armor [1].,True,False,1.0,True,False,2971,50,30.56
+2026-12-20T11:38:15,2026-12-20T11:47:11,42,3b,D20,document,1,"A fighter's hit die is d10 [1]. At 1st level, a fighter has 10 + their Constitution modifier in hit points [1].",False,False,1.0,True,False,3215,96,25.59
+2026-12-20T11:38:15,2026-12-20T11:47:45,42,3b,M01,multi,1,"According to the rules for [1] Fireball, when a 5th-level spell slot is used to cast this spell, the damage increases by 1d6 for each slot level above 3rd. The base damage is 8d6. Therefore, with a 5th-level spell slot, the damage increases by 2d6 (since 5 - 3 = 2). The total damage is then (8 + 2)d6, which averages to 5.75 per die. Thus, the total average damage is 5.75. [1]",False,False,1.0,True,False,4391,170,33.28
+2026-12-20T11:38:15,2026-12-20T11:48:18,42,3b,M01,multi,2,"According to the rules for [1] Fireball, when a 5th-level spell slot is used to cast this spell, the damage increases by 1d6 for each slot level above 3rd. The base damage is 8d6. Therefore, with a 5th-level spell slot, the damage increases by 2d6 (since 5 - 3 = 2). The total damage is then (8 + 2)d6, which averages to 5.75 per die. Thus, the total average damage is 5.75. [1]",False,False,1.0,True,False,4391,174,33.08
+2026-12-20T11:38:15,2026-12-20T11:48:51,42,3b,M01,multi,3,"According to the rules for [1] Fireball, when a 5th-level spell slot is used to cast this spell, the damage increases by 1d6 for each slot level above 3rd. The base damage is 8d6. Therefore, with a 5th-level spell slot, the damage increases by 2d6 (since 5 - 3 = 2). The total damage is then (8 + 2)d6, which averages to 5.75 per die. Thus, the total average damage is 5.75. [1]",False,False,1.0,True,False,4391,174,33.19
+2026-12-20T11:38:15,2026-12-20T11:49:10,42,3b,M02,multi,1,"I don't know.
+[1]",False,False,1.0,True,True,4656,49,19.33
+2026-12-20T11:38:15,2026-12-20T11:49:29,42,3b,M02,multi,2,"I don't know.
+[1]",False,False,1.0,True,True,4656,49,18.66
+2026-12-20T11:38:15,2026-12-20T11:49:48,42,3b,M02,multi,3,"I don't know.
+[1]",False,False,1.0,True,True,4656,49,18.66
+2026-12-20T11:38:15,2026-12-20T11:50:16,42,3b,M03,multi,1,"I don't know.
+[1]",False,False,1.0,True,True,4486,132,28.52
+2026-12-20T11:38:15,2026-12-20T11:50:44,42,3b,M03,multi,2,"I don't know.
+[1]",False,False,1.0,True,True,4486,132,27.84
+2026-12-20T11:38:15,2026-12-20T11:51:12,42,3b,M03,multi,3,"I don't know.
+[1]",False,False,1.0,True,True,4486,132,28.16
+2026-12-20T11:38:15,2026-12-20T11:51:56,42,3b,M04,multi,1,"According to the passage [1], Magic Missile deals 1d4 + 1 force damage per dart. When you cast this spell using a 3rd-level spell slot, you create one more dart for each slot level above 1st. Therefore, using a 3rd-level spell slot, you create 3 darts (1st level + 2 additional darts for the 3rd-level slot).
+
+The damage calculation for each dart is 1d4 + 1. The average damage per dart is calculated as follows:
+- The average of 1d4 is 2.5.
+- Adding the +1 modifier gives an average of 3.5 per dart.
+
+For 3 darts, the total average damage is:
+\[ 3 \times 3.5 = 10.5 \]
+
+Thus, the total average damage from casting Magic Missile using a 3rd-level spell slot is 10.5.",False,False,1.0,True,False,3881,263,43.31
+2026-12-20T11:38:15,2026-12-20T11:52:36,42,3b,M04,multi,2,"According to the passage [1], Magic Missile deals 1d4 + 1 force damage per dart. When you cast this spell using a 3rd-level spell slot, you create one more dart for each slot level above 1st. Therefore, using a 3rd-level spell slot, you create 3 darts (1st level + 2 additional darts for the 3rd-level slot).
+
+The damage calculation for each dart is 1d4 + 1. The average damage per dart is calculated as follows:
+- The average of 1d4 is 2.5.
+- Adding the +1 modifier gives an average of 3.5 per dart.
+
+For 3 darts, the total average damage is:
+\[ 3 \times 3.5 = 10.5 \]
+
+Thus, the total average damage from casting Magic Missile using a 3rd-level spell slot is 10.5.",False,False,1.0,True,False,3881,237,40.2
+2026-12-20T11:38:15,2026-12-20T11:53:16,42,3b,M04,multi,3,"According to the passage [1], Magic Missile deals 1d4 + 1 force damage per dart. When you cast this spell using a 3rd-level spell slot, you create one more dart for each slot level above 1st. Therefore, using a 3rd-level spell slot, you create 3 darts (1st level + 2 additional darts for the 3rd-level slot).
+
+The damage calculation for each dart is 1d4 + 1. The average damage per dart is calculated as follows:
+- The average of 1d4 is 2.5.
+- Adding the +1 modifier gives an average of 3.5 per dart.
+
+For 3 darts, the total average damage is:
+\[ 3 \times 3.5 = 10.5 \]
+
+Thus, the total average damage from casting Magic Missile using a 3rd-level spell slot is 10.5.",False,False,1.0,True,False,3881,237,39.760000000000005
+2026-12-20T11:38:15,2026-12-20T11:53:32,42,3b,M05,multi,1,"I don't know.
+[2]",False,False,1.0,True,True,2377,26,15.839999999999998
+2026-12-20T11:38:15,2026-12-20T11:53:47,42,3b,M05,multi,2,"I don't know.
+[2]",False,False,1.0,True,True,2377,26,15.370000000000001
+2026-12-20T11:38:15,2026-12-20T11:54:03,42,3b,M05,multi,3,"I don't know.
+[2]",False,False,1.0,True,True,2377,26,15.47
+2026-12-20T11:38:15,2026-12-20T11:54:25,42,3b,M06,multi,1,I don't know. The passage does not provide the fixed hit point value for a 3rd-level fighter with a Constitution score of 14. We need to know the fixed hit point value at each level to calculate the fighter's hit points [2].,False,False,0.5,False,True,3102,84,22.84
+2026-12-20T11:38:15,2026-12-20T11:54:47,42,3b,M06,multi,2,I don't know. The passage does not provide the fixed hit point value for a 3rd-level fighter with a Constitution score of 14. We need to know the fixed hit point value at each level to calculate the fighter's hit points [2].,False,False,0.5,False,True,3102,82,21.57
+2026-12-20T11:38:15,2026-12-20T11:55:09,42,3b,M06,multi,3,I don't know. The passage does not provide the fixed hit point value for a 3rd-level fighter with a Constitution score of 14. We need to know the fixed hit point value at each level to calculate the fighter's hit points [2].,False,False,0.5,False,True,3102,82,21.560000000000002
+2026-12-20T11:38:15,2026-12-20T11:55:37,42,3b,M07,multi,1,"To determine the ability modifiers for the given scores, we can use the Ability Scores and Modifiers table provided in [2].
+
+For Strength (score 15):
+- Using the table, a score of 15 corresponds to a modifier of +2.
+
+For Charisma (score 8):
+- Using the table, a score of 8 corresponds to a modifier of +0.
+
+Therefore, the two ability modifiers are +2 for Strength and +0 for Charisma. [2]",False,False,1.0,True,False,4687,130,28.53
+2026-12-20T11:38:15,2026-12-20T11:56:05,42,3b,M07,multi,2,"To determine the ability modifiers for the given scores, we can use the Ability Scores and Modifiers table provided in [2].
+
+For Strength (score 15):
+- Using the table, a score of 15 corresponds to a modifier of +2.
+
+For Charisma (score 8):
+- Using the table, a score of 8 corresponds to a modifier of +0.
+
+Therefore, the two ability modifiers are +2 for Strength and +0 for Charisma. [2]",False,False,1.0,True,False,4687,131,27.52
+2026-12-20T11:38:15,2026-12-20T11:56:33,42,3b,M07,multi,3,"To determine the ability modifiers for the given scores, we can use the Ability Scores and Modifiers table provided in [2].
+
+For Strength (score 15):
+- Using the table, a score of 15 corresponds to a modifier of +2.
+
+For Charisma (score 8):
+- Using the table, a score of 8 corresponds to a modifier of +0.
+
+Therefore, the two ability modifiers are +2 for Strength and +0 for Charisma. [2]",False,False,1.0,True,False,4687,131,27.6
+2026-12-20T11:38:15,2026-12-20T11:56:55,42,3b,M08,multi,1,The tool result is 7.5. The average hit points regained by the target when the cleric casts Cure Wounds using a 3rd-level spell slot is [1].,False,False,1.0,True,False,3586,73,22.0
+2026-12-20T11:38:15,2026-12-20T11:57:16,42,3b,M08,multi,2,The tool result is 7.5. The average hit points regained by the target when the cleric casts Cure Wounds using a 3rd-level spell slot is [1].,False,False,1.0,True,False,3586,73,21.16
+2026-12-20T11:38:15,2026-12-20T11:57:37,42,3b,M08,multi,3,The tool result is 7.5. The average hit points regained by the target when the cleric casts Cure Wounds using a 3rd-level spell slot is [1].,False,False,1.0,True,False,3586,73,21.18
+2026-12-20T11:38:15,2026-12-20T11:58:28,42,3b,M09,multi,1,"I don't know. To determine if the goblin drops to 0 hit points on average, we need to know the goblin's hit points and the damage output of the Magic Missile spell. The damage output is 1d4 + 1 force damage per dart, and there are three darts. The average damage per dart is calculated as follows: [1d4 + 1] * 3 = (1 + 1 + 2 + 3 + 4 + 5) / 3 = 15 / 3 = 5. Therefore, the goblin would take an average of 5 damage per dart, for a total of 15 damage. However, without knowing the goblin's hit points, we cannot determine if it drops to 0 hit points. We need to know the goblin's hit points to answer this question. [1]",False,False,0.5,True,True,3742,334,50.7
+2026-12-20T11:38:15,2026-12-20T11:59:18,42,3b,M09,multi,2,"I don't know. To determine if the goblin drops to 0 hit points on average, we need to know the goblin's hit points and the damage output of the Magic Missile spell. The damage output is 1d4 + 1 force damage per dart, and there are three darts. The average damage per dart is calculated as follows: [1d4 + 1] * 3 = (1 + 1 + 2 + 3 + 4 + 5) / 3 = 15 / 3 = 5. Therefore, the goblin would take an average of 5 damage per dart, for a total of 15 damage. However, without knowing the goblin's hit points, we cannot determine if it drops to 0 hit points. We need to know the goblin's hit points to answer this question. [1]",False,False,0.5,True,True,3742,334,50.18
+2026-12-20T11:38:15,2026-12-20T12:00:08,42,3b,M09,multi,3,"I don't know. To determine if the goblin drops to 0 hit points on average, we need to know the goblin's hit points and the damage output of the Magic Missile spell. The damage output is 1d4 + 1 force damage per dart, and there are three darts. The average damage per dart is calculated as follows: [1d4 + 1] * 3 = (1 + 1 + 2 + 3 + 4 + 5) / 3 = 15 / 3 = 5. Therefore, the goblin would take an average of 5 damage per dart, for a total of 15 damage. However, without knowing the goblin's hit points, we cannot determine if it drops to 0 hit points. We need to know the goblin's hit points to answer this question. [1]",False,False,0.5,True,True,3742,334,49.69
+2026-12-20T11:38:15,2026-12-20T12:00:39,42,3b,M10,multi,1,"I don't know.
+The passage does not provide information on the average hit points of an ogre or the damage dealt by a 5th-level Fireball spell.",False,False,0.5,False,True,4326,62,31.369999999999997
+2026-12-20T11:38:15,2026-12-20T12:00:59,42,3b,M10,multi,2,"I don't know.
+The passage does not provide information on the average hit points of an ogre or the damage dealt by a 5th-level Fireball spell.",False,False,0.5,False,True,4326,63,19.96
+2026-12-20T11:38:15,2026-12-20T12:01:19,42,3b,M10,multi,3,"I don't know.
+The passage does not provide information on the average hit points of an ogre or the damage dealt by a 5th-level Fireball spell.",False,False,0.5,False,True,4326,63,19.75
+2026-12-20T11:38:15,2026-12-20T12:01:38,42,3b,S01,sans_reponse,1,I don't know. The Bladesinging tradition is not mentioned in the provided passages.,True,False,,,True,5630,47,19.11
+2026-12-20T11:38:15,2026-12-20T12:01:57,42,3b,S02,sans_reponse,1,I don't know. The provided passages do not contain information about the Hexblade's Curse feature of the Hexblade warlock.,True,False,,,True,3336,57,19.27
+2026-12-20T11:38:15,2026-12-20T12:02:17,42,3b,S03,sans_reponse,1,I don't know. The SRD does not provide information about the flying speed of aarakocra characters.,True,False,,,True,4641,57,19.720000000000002
+2026-12-20T11:38:15,2026-12-20T12:02:49,42,3b,S04,sans_reponse,1,I don't know. The provided passages do not contain information about the armor class and hit points of a beholder.,True,False,,,True,3153,54,32.08
+2026-12-20T11:38:15,2026-12-20T12:03:10,42,3b,S05,sans_reponse,1,I don't know. [1] does not specify when an Eldritch Knight learns its first spells.,True,False,,,True,2492,51,20.52
+2026-12-20T11:38:15,2026-12-20T12:03:37,42,3b,A01,ambigu,1,"I don't know. The question requires specifying the level of the spell slot used to cast Fireball, which is not provided in the given passages.",False,False,1.0,,True,4001,45,27.04
+2026-12-20T11:38:15,2026-12-20T12:04:00,42,3b,A02,ambigu,1,"According to [3], Cure Wounds heals a creature you touch, regaining a number of hit points equal to 1d8 + your spellcasting ability modifier. Therefore, the number of hit points healed by Cure Wounds can vary each time it is cast, depending on the roll of the d8 dice and your spellcasting ability modifier.",False,False,1.0,,False,3031,94,23.22
+2026-12-20T11:38:15,2026-12-20T12:04:23,42,3b,A03,ambigu,1,"I don't know. The passages provided do not specify the level of the enemy's spell or the level of the sorcerer's spell slot used for Counterspell. Without this information, it's impossible to determine if Counterspell can stop the enemy's spell. [1]",False,False,1.0,,True,2920,87,22.47
+2026-12-20T11:38:15,2026-12-20T12:04:27,42,3b,A04,ambigu,1,Set hitPoints to 0? Please confirm.,False,False,0.0,,False,266,15,3.99
+2026-12-20T11:38:15,2026-12-20T12:04:54,42,3b,A05,ambigu,1,"According to the passage [1], when you cast the *Magic Missile* spell using a spell slot of 2nd level or higher, the spell creates one more dart for each slot level above 1st. Therefore, if you use a 2nd-level spell slot to cast *Magic Missile*, it would create 2 darts. I don't know for levels above 2nd.",False,False,1.0,,True,3627,100,27.75
