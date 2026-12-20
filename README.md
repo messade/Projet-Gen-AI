@@ -121,7 +121,9 @@ Ollama doit tourner, avec le modèle `qwen2.5:3b`. Sous Windows, remplacer `.ven
 | `0` | LLM seul, prompt commun |
 | `0b` | LLM seul, sans la consigne « I don't know » |
 | `1` | RAG |
-| `2`, `3a`, `3b` | Ignorés tant que leur module n'existe pas dans `srd/` |
+| `2` | Agent : recherche, calcul, dés (graine fixée), fiche de personnage (`srd/niveau2.py`) |
+| `3a` | Niveau 2 + reranking, une reformulation puis « I don't know » sous le seuil (`srd/niveau3a.py`) |
+| `3b` | Niveau 2 + demande de précision avant de répondre (`srd/niveau3b.py`) |
 
 ### 3. Les résultats
 

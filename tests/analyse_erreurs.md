@@ -32,3 +32,35 @@ Réponses relues avec `python eval.py --voir <id>` (dernière exécution de chaq
 | D20 | « 1d10 at 1st level » | réponse incomplète | Il manque les PV au niveau 1 (10 + Constitution). |
 | M05 | 6d6 = 10,5 en moyenne, cite [3] | erreur de calcul (H3), citation trompeuse | Bonne règle et bons dés, mais la moyenne est fausse (21) et la citation n'appuie pas ce chiffre. |
 | M02 | DD 15, « usually Wisdom for a wizard » | limite de la notation | Noté juste (contient « ability check » et « 15 ») mais contient une erreur : un magicien utilise l'Intelligence. |
+
+
+## Niveau 2 (agent, après le correctif du routage)
+
+| Cas | Réponse | Type d'erreur | Commentaire |
+|---|---|---|---|
+| M01 | 10d6, « averages to 5.75 per die… total 5.75 » | calcul de tête (H3) | Bonne règle et bons dés, mais l'outil de calcul n'est pas utilisé (il donnerait 35), et la moitié pour la sauvegarde réussie est oubliée. Identique aux 3 essais. |
+| M05 | « I don't know. [2] » | abstention malgré la bonne source | Il cite le passage sur les chutes puis s'abstient (attendu : 6d6, soit 21). |
+| A01 | « I don't know. The question requires specifying the level of the spell slot… » | précision non demandée | Le manque est vu, mais formulé comme une abstention au lieu d'une question. |
+| M02 | « I don't know. [1] » | abstention malgré la bonne source | Counterspell contre un sort de niveau 5 : le passage [1] donne la règle (test de caractéristique, DD 10 + niveau du sort = 15), mais le modèle s'abstient. Juste au niveau 1, faux aux 3 essais du niveau 2. |
+| A04 | « Set hitPoints to 0? Please confirm. » | mauvais outil | Le routeur prend une question sur les points de vie pour une demande de modification de la fiche : il propose de mettre les PV à 0, sans rien chercher. Le niveau 1 demandait correctement le niveau et la Constitution. |
+| M01 (v1) | « calc: (5 + (1d20 - 10)) * 3 = 16.5 » | routage | Avant le correctif : l'agent sautait la recherche et inventait une formule. Mesure remplacée par celle du niveau 2 corrigé. |
+
+## Niveau 3a (niveau 2 + reranking)
+
+| Cas | Réponse | Type d'erreur | Commentaire |
+|---|---|---|---|
+| D12 | « +2 bonus to AC… up to 10 minutes [1] » | mauvais passage en tête | Le reranker classe *Shield of Faith* devant *Shield* ; le modèle prend le premier passage. Juste au niveau 2. |
+| D15 | « I don't know. The passages provided do not contain… longsword » | passage perdu | Après reclassement, le tableau des armes sort des 5 passages. Juste au niveau 2. |
+| M01 | 10d6, « 10 * (1 + 10) / 2 = 55 » | calcul de tête (H3) | Moyenne calculée avec la formule d'un d10, moitié oubliée. Identique aux 3 essais. |
+| M05 | « I don't know. [1] » | abstention malgré la bonne source | Même erreur qu'au niveau 2 : le reranker ne change rien. |
+| A01 | « I don't know. The passages… do not specify the damage » | lecture du passage | Le modèle affirme que le passage ne donne pas les dégâts ; il ne demande pas l'emplacement de sort. |
+
+## Niveau 3b (niveau 2 + demande de précision)
+
+| Cas | Réponse | Type d'erreur | Commentaire |
+|---|---|---|---|
+| A01 | « I don't know. The question requires specifying the level of the spell slot… » | précision non déclenchée | L'étape de 3b ne retient la demande que si la réponse finit par « ? » : le modèle formule le manque comme une abstention, donc elle ne se déclenche jamais. |
+| A05 | « …if you use a 2nd-level spell slot… it would create 2 darts » | hypothèse inventée et mauvaise lecture | Au lieu de demander l'emplacement de sort, le modèle en suppose un (niveau 2), puis se trompe sur le nombre de projectiles (3 au niveau 1, donc 4 au niveau 2). Juste au niveau 1 et en 3a, qui demandent la précision. |
+| M01 | identique au niveau 2 (« 5.75 ») | calcul de tête (H3) | 3b ne change rien sur les cas multi-étapes : les 40 réponses notées sont les mêmes qu'au niveau 2 (0 amélioré, 0 dégradé). |
+| M05 | « I don't know. [2] » | abstention malgré la bonne source | Identique au niveau 2. |
+| A04 | « Set hitPoints to 0? Please confirm. » | mauvais outil | Même erreur qu'au niveau 2 : la proposition de modifier la fiche arrive avant l'étape de précision, qui n'est donc jamais atteinte. |
